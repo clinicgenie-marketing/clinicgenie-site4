@@ -80,6 +80,16 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <a
+                  href="https://clinic-genie-stimulation.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-sans text-base text-onDark/85 transition-colors hover:text-onDark"
+                >
+                  Clinic Genie Simulation
+                </a>
+              </li>
             </ul>
           </nav>
 
