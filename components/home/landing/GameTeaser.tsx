@@ -1,16 +1,20 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Pause, Play } from "lucide-react";
+import { Pause, Play, Trophy, Users } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 import { LandingKicker } from "@/components/home/landing/LandingLayout";
 import { GameOffice } from "@/components/home/landing/GameOffice";
+import type { GameStats } from "@/lib/game-stats";
 
 const GAME_URL = "https://clinic-genie-stimulation.vercel.app/";
 
-/** Homepage teaser for Clinic Genie: The Game. */
-export function GameTeaser() {
+const STAT_PILL =
+  "inline-flex max-w-full items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-2.5 py-1 text-sm text-[#C9E4EA]";
+
+/** Homepage teaser for Clinic Genie: The Game. `stats` come from the game; each number hides until it exists. */
+export function GameTeaser({ stats }: { stats?: GameStats | null }) {
   // `null` until mounted, so reduced-motion users never see an animated first frame.
   const [paused, setPaused] = useState<boolean | null>(null);
 
@@ -46,7 +50,26 @@ export function GameTeaser() {
           <span className="block">Think you could manage a</span>{" "}
           <span className="block text-genie">clinical marketing agency?</span>
         </h2>
-        <p className="max-w-[46ch] text-lead text-pretty text-[#C9E4EA]">$20,000 startup. You manage.</p>
+        <div className="flex flex-wrap items-center gap-2">
+          <p className="text-lead text-pretty text-[#C9E4EA]">$20,000 startup. You manage.</p>
+          {stats?.played ? (
+            <p className={STAT_PILL}>
+              <Users className="h-3.5 w-3.5 text-genie" aria-hidden="true" />
+              <span>
+                <strong className="font-semibold text-white">{stats.played.count}</strong> {stats.played.noun}
+              </span>
+            </p>
+          ) : null}
+          {stats?.top ? (
+            <p className={STAT_PILL}>
+              <Trophy className="h-3.5 w-3.5 shrink-0 text-[#FFD66B]" aria-hidden="true" />
+              <span className="min-w-0 truncate">
+                Leading player: <strong className="font-semibold text-white">{stats.top.name}</strong>
+                {stats.top.score ? ` ${stats.top.score}` : null}
+              </span>
+            </p>
+          ) : null}
+        </div>
       </header>
 
       <GameOffice

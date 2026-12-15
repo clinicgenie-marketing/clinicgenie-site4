@@ -25,6 +25,7 @@ import { PageFinale } from "@/components/ui/PageFinale";
 import { ClinicGenieGap } from "@/components/home/landing/ClinicGenieGap";
 import { WishStack } from "@/components/home/landing/WishStack";
 import { GameTeaser } from "@/components/home/landing/GameTeaser";
+import { getGameStats } from "@/lib/game-stats";
 import { MagicProcess } from "@/components/home/landing/MagicProcess";
 import { PortfolioWorksCarousel } from "@/components/home/landing/PortfolioWorksCarousel";
 import { AlliesCards, AlliesTagline } from "@/components/home/landing/AlliesCards";
@@ -75,7 +76,8 @@ export const viewport: Viewport = {
 export const revalidate = 60;
 
 export default async function HomePage() {
-  const insightPosts = (await getAllGenieTips()).slice(0, 3);
+  const [tips, gameStats] = await Promise.all([getAllGenieTips(), getGameStats()]);
+  const insightPosts = tips.slice(0, 3);
 
   return (
     <div className="home-landing-flow">
@@ -127,7 +129,7 @@ export default async function HomePage() {
 
       {/* 3b — Clinic Genie: The Game teaser */}
       <LandingSection id="the-game" tone="white" className="pb-20 pt-0 sm:pb-24 lg:pb-32">
-        <GameTeaser />
+        <GameTeaser stats={gameStats} />
       </LandingSection>
 
       {/* 4 — Meet your Clinic Genie: capabilities-style rows */}
