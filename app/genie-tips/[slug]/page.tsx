@@ -158,18 +158,18 @@ export default async function GenieTipPage({ params }: GenieTipPageProps) {
               </time>
             ) : null}
 
-            <h1 className="mt-3 font-display text-h1 text-balance text-ink-900">
+            <h1 className="mt-4 font-display text-h1 text-balance text-ink-900">
               {post.title}
             </h1>
 
             {post.description ? (
-              <p className="mt-5 max-w-prose text-lead text-pretty text-ink-500">
+              <p className="mt-6 max-w-prose text-lead text-pretty text-ink-500">
                 {post.description}
               </p>
             ) : null}
           </header>
 
-          <div className="mt-10 grid gap-10 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-x-12 lg:gap-y-12">
+          <div className="mt-10 grid grid-cols-1 gap-10 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-x-12 lg:gap-y-12">
             {post.coverImage ? (
               <figure className="overflow-hidden rounded-2xl bg-cg-mist lg:col-span-8 lg:col-start-1 lg:row-start-1 xl:col-span-9">
                 <GenieTipCoverImage

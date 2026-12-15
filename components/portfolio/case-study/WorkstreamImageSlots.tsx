@@ -63,7 +63,7 @@ export function WorkstreamImageSlots({
   return (
     <ul
       className={cn(
-        "grid list-none grid-cols-3 gap-3 lg:grid-cols-1 lg:gap-5",
+        "grid list-none grid-cols-3 gap-4 lg:grid-cols-1 lg:gap-6",
         className
       )}
     >

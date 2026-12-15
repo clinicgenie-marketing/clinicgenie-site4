@@ -8,7 +8,7 @@ import type { CaseStudy } from "@/lib/data/portfolio";
 export function CaseCard({ study }: { study: CaseStudy }) {
   return (
     <article
-      className="glass relative flex h-full flex-col gap-4 overflow-hidden rounded-2xl p-7 sm:p-8"
+      className="glass relative flex h-full flex-col gap-4 overflow-hidden rounded-2xl p-6 sm:p-8"
       style={{ ["--accent" as string]: study.accent }}
       aria-label={`${study.name} project`}
     >
@@ -27,14 +27,14 @@ export function CaseCard({ study }: { study: CaseStudy }) {
         {study.tags.map((tag) => (
           <li
             key={tag}
-            className="inline-flex items-center rounded-pill border border-white/15 bg-white/[0.05] px-3 py-1 font-sans text-xs uppercase tracking-wider text-onDark-muted"
+            className="inline-flex items-center rounded-pill border border-white/15 bg-white/[0.05] px-4 py-1 font-sans text-xs uppercase tracking-wider text-onDark-muted"
           >
             {tag}
           </li>
         ))}
       </ul>
 
-      <div className="mt-auto flex flex-col gap-3 border-t border-white/15 pt-5">
+      <div className="mt-auto flex flex-col gap-4 border-t border-white/15 pt-6">
         <span className="text-base font-semibold text-onDark">{study.result}</span>
         <span className="text-sm font-medium text-onDark-muted">Case study coming soon</span>
       </div>

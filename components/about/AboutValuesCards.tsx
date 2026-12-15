@@ -10,7 +10,7 @@ import styles from "./AboutValuesCards.module.css";
 export function AboutValuesCards(_props: { tone?: "light" | "dark" } = {}) {
   return (
     <motion.div
-      className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5"
+      className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6"
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, margin: "-10% 0px" }}

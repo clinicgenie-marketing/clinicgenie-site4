@@ -10,7 +10,7 @@ import { CONTACT_SPECIALTIES } from "@/lib/data/contact";
 import styles from "./ContactSection.module.css";
 
 const FIELD_BASE =
-  "w-full rounded-xl border bg-white px-4 py-3 text-[0.9375rem] text-ink-900 placeholder:text-ink-500/55 transition-[box-shadow,border-color] duration-ui ease-out-soft focus:outline-none";
+  "w-full rounded-xl border bg-white px-4 py-4 text-[0.9375rem] text-ink-900 placeholder:text-ink-500/55 transition-[box-shadow,border-color] duration-ui ease-out-soft focus:outline-none";
 const FIELD_REST = "border-hairline-light hover:border-genie-300/70";
 const FIELD_FOCUS =
   "border-genie-400 shadow-[0_0_0_3px_rgba(24,196,217,0.18),0_0_18px_rgba(24,196,217,0.12)]";
@@ -142,7 +142,7 @@ export function ContactForm() {
 
   return (
     <div className={styles.formCard}>
-      <div className="p-7 sm:p-8">
+      <div className="p-6 sm:p-8">
         <form
           onSubmit={handleSubmit}
           onInvalid={handleInvalid}
@@ -164,7 +164,7 @@ export function ContactForm() {
               autoComplete="off"
             />
           </div>
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             <div
               className="flex flex-col gap-2"
               onFocusCapture={() => handleFocus("name")}
@@ -328,7 +328,7 @@ export function ContactForm() {
           </div>
 
           <div className="flex flex-col gap-2">
-            <div className="flex items-start gap-3">
+            <div className="flex items-start gap-4">
               <input
                 id={fid("consent")}
                 name="consent"
@@ -362,13 +362,13 @@ export function ContactForm() {
               id={formErrorId}
               role="alert"
               tabIndex={-1}
-              className="rounded-xl border border-feedback-error/25 bg-feedback-error/10 px-4 py-3 text-sm text-feedback-error focus:outline-none focus-visible:shadow-[0_0_0_3px_rgba(24,196,217,0.35)]"
+              className="rounded-xl border border-feedback-error/25 bg-feedback-error/10 px-4 py-4 text-sm text-feedback-error focus:outline-none focus-visible:shadow-[0_0_0_3px_rgba(24,196,217,0.35)]"
             >
               {error}
             </p>
           ) : null}
 
-          <div className="flex flex-col gap-3 pt-1">
+          <div className="flex flex-col gap-4 pt-1">
             <MagneticButton
               type="submit"
               size="lg"

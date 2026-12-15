@@ -9,10 +9,10 @@ export function CaseStudyMetrics({ study }: { study: CaseStudy }) {
     <section
       id="what-changed"
       data-nav-theme="dark"
-      className="scroll-mt-24 bg-[#062D36] py-20 text-onDark md:py-28"
+      className="scroll-mt-24 bg-[#062D36] py-12 text-onDark sm:py-16 md:py-28"
     >
       <Container size="wide">
-        <div className="grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <Reveal className="lg:col-span-4">
             <header className="flex max-w-md flex-col items-start gap-4 text-left">
               <LandingKicker light align="left">
@@ -32,7 +32,7 @@ export function CaseStudyMetrics({ study }: { study: CaseStudy }) {
             </header>
           </Reveal>
 
-          <RevealGroup className="grid sm:grid-cols-2 lg:col-span-8">
+          <RevealGroup className="grid grid-cols-1 sm:grid-cols-2 lg:col-span-8">
             {study.changes.map((change, index) => (
               <RevealItem
                 key={change.title}

@@ -10,7 +10,7 @@ function isExternalHref(href: string): boolean {
 
 function ItemLink({ href, label }: { href: string; label: string }) {
   const className =
-    "mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-genie-300 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-400";
+    "mt-4 inline-flex items-center gap-2 text-sm font-semibold text-genie-300 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-400";
 
   if (isExternalHref(href)) {
     return (
@@ -36,10 +36,10 @@ export function PillarMechanicsSection({ pillar }: { pillar: CorePillar }) {
     <section
       id={pillar.mechanicsId}
       data-nav-theme="dark"
-      className="bg-night-800 py-20 text-onDark md:py-28"
+      className="bg-night-800 py-12 text-onDark sm:py-16 md:py-28"
     >
       <div className="relative left-1/2 w-screen -translate-x-1/2 px-[var(--page-pad)]">
-        <div className="mx-auto grid w-full max-w-[96rem] gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
+        <div className="mx-auto grid grid-cols-1 w-full max-w-[96rem] gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <Reveal className="lg:col-span-4">
             <header className="flex max-w-md flex-col items-start gap-4 text-left">
               <SectionEyebrow tone="dark" align="left">
@@ -57,7 +57,7 @@ export function PillarMechanicsSection({ pillar }: { pillar: CorePillar }) {
             </header>
           </Reveal>
 
-          <RevealGroup className="grid sm:grid-cols-2 lg:col-span-8">
+          <RevealGroup className="grid grid-cols-1 sm:grid-cols-2 lg:col-span-8">
             {items.map((item, index) => (
               <RevealItem
                 key={item.title}

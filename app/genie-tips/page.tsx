@@ -124,7 +124,7 @@ export default async function GenieTipsPage({
                 <p className="font-display text-h4 text-ink-900">
                   No Genie Tips published yet
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-ink-700">
+                <p className="mt-4 text-sm leading-relaxed text-ink-700">
                   New clinic growth insights will appear here once they are
                   published. In the meantime, start a conversation about your
                   clinic goals.
@@ -143,7 +143,7 @@ export default async function GenieTipsPage({
                 ) : null}
 
                 {gridPosts.length > 0 ? (
-                  <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8 lg:gap-y-12">
+                  <ul className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8 lg:gap-y-12">
                     {gridPosts.map((post) => (
                       <li key={post.id}>
                         <NotionPostCard post={post} />

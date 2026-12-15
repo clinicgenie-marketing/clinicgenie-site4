@@ -11,7 +11,7 @@ export function ContactIntro() {
       >
         Tell us your clinic&apos;s <span className="genie-text">wish</span>.
       </h1>
-      <p className="max-w-xl text-pretty text-body leading-relaxed text-[#C9E4EA]">
+      <p className="desc-p1 max-w-xl text-pretty text-body leading-relaxed text-[#C9E4EA]">
         Whatever you are dreaming up, launching, redesigning, or growing, it starts with one
         conversation. Tell us where your clinic wants to grow.
       </p>

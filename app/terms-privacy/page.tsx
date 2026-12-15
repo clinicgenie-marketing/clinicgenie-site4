@@ -69,9 +69,9 @@ export default function TermsPrivacyPage() {
           breadcrumbList(nestedBreadcrumbs([{ name: TERMS_TITLE, path: TERMS_PATH }])),
         ])}
       />
-      <Section tone="light" className="pt-36">
+      <Section tone="light" className="pt-28 lg:pt-36">
         <Container size="prose" className="flex flex-col gap-6">
-          <header className="flex flex-col gap-3">
+          <header className="flex flex-col gap-4">
             <h1 className="text-h1 font-display text-ink-900">Terms &amp; Privacy</h1>
             <p className="text-sm text-ink-700">
               Effective date: {TERMS_PRIVACY_DATES.effective}
@@ -91,7 +91,7 @@ export default function TermsPrivacyPage() {
 
           <div className="prose-reading flex flex-col gap-8 text-ink-700">
             {TERMS_PRIVACY_SECTIONS.map((section) => (
-              <section key={section.number} className="flex flex-col gap-3">
+              <section key={section.number} className="flex flex-col gap-4">
                 <h2 className="text-h3 font-display text-ink-900">
                   {section.number}. {section.title}
                 </h2>

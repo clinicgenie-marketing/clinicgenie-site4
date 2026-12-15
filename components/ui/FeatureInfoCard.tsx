@@ -132,9 +132,9 @@ export function FeatureInfoCard({
     <article
       className={cn(
         styles.card,
-        "group/card relative flex h-full w-full min-w-0 flex-col rounded-2xl bg-white p-7 shadow-card transition-shadow duration-ui hover:shadow-lg motion-reduce:transition-none md:p-8",
+        "group/card relative flex h-full w-full min-w-0 flex-col rounded-2xl bg-white p-6 shadow-card transition-shadow duration-ui hover:shadow-lg motion-reduce:transition-none md:p-8",
         isCentered ? "items-center text-center" : "items-start text-left",
-        hasGraphic ? "min-h-[17.5rem] gap-5" : "gap-3",
+        hasGraphic ? "min-h-[17.5rem] gap-6" : "gap-4",
         compact && styles.cardCompact,
         className
       )}
@@ -142,7 +142,7 @@ export function FeatureInfoCard({
       {hasGraphic || badge ? (
         <div
           className={cn(
-            "flex w-full min-w-0 items-start gap-3",
+            "flex w-full min-w-0 items-start gap-4",
             isCentered && !badge ? "justify-center" : "justify-between"
           )}
         >
@@ -201,7 +201,7 @@ export function FeatureInfoCard({
             <span />
           )}
           {badge ? (
-            <span className="rounded-pill bg-ink-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-ink-600">
+            <span className="rounded-pill bg-ink-100 px-4 py-1 text-xs font-semibold uppercase tracking-wide text-ink-600">
               {badge}
             </span>
           ) : null}

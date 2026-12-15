@@ -206,7 +206,7 @@ export function ServicesNavDropdown({
           >
             <div className={styles.shell}>
               <div className={styles.panel}>
-                <header className="relative z-10 flex flex-col gap-4 px-6 pb-2 pt-7 sm:flex-row sm:items-end sm:justify-between sm:gap-8 sm:px-8 sm:pb-3 sm:pt-8">
+                <header className="relative z-10 flex flex-col gap-4 px-6 pb-2 pt-6 sm:flex-row sm:items-end sm:justify-between sm:gap-8 sm:px-8 sm:pb-4 sm:pt-8">
                   <div className="max-w-md">
                     <p className="text-kicker uppercase text-genie-300">Services</p>
                     <p className="mt-2 font-display text-h5 font-semibold tracking-tight text-onDark text-balance">
@@ -217,14 +217,14 @@ export function ServicesNavDropdown({
                   <Link
                     href={SERVICES_PILLARS_INDEX.href}
                     aria-current={pathname === SERVICES_PILLARS_INDEX.href ? "page" : undefined}
-                    className="inline-flex shrink-0 items-center gap-1.5 self-start text-sm font-medium text-genie-300 transition-colors duration-micro hover:text-genie-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-400 sm:self-auto"
+                    className="inline-flex shrink-0 items-center gap-2 self-start text-sm font-medium text-genie-300 transition-colors duration-micro hover:text-genie-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-400 sm:self-auto"
                   >
                     {SERVICES_PILLARS_INDEX.label}
                     <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" strokeWidth={1.75} />
                   </Link>
                 </header>
 
-                <div className="relative z-10 grid grid-cols-1 gap-6 px-4 py-4 sm:gap-8 sm:px-6 sm:py-5 lg:grid-cols-2 lg:gap-10 lg:px-8 lg:pb-6 lg:pt-5">
+                <div className="relative z-10 grid grid-cols-1 gap-6 px-4 py-4 sm:gap-8 sm:px-6 sm:py-6 lg:grid-cols-2 lg:gap-10 lg:px-8 lg:pb-6 lg:pt-6">
                   {SERVICES_GROUPS.map((group, groupIndex) => {
                     const groupOffset = SERVICES_GROUPS.slice(0, groupIndex).reduce(
                       (total, current) => total + current.items.length,

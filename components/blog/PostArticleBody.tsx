@@ -24,11 +24,11 @@ function PostSectionView({
       ))}
 
       {section.list && section.list.length > 0 && (
-        <div className="flex flex-col gap-3 pt-1">
+        <div className="flex flex-col gap-4 pt-1">
           {section.listLabel && (
             <p className="font-semibold text-ink-900">{section.listLabel}</p>
           )}
-          <ul className="flex list-disc flex-col gap-2.5 pl-5 text-body leading-relaxed text-ink-700 marker:text-ink-500">
+          <ul className="flex list-disc flex-col gap-2 pl-6 text-body leading-relaxed text-ink-700 marker:text-ink-500">
             {section.list.map((item) => (
               <li key={item.title}>
                 <span className="font-semibold text-ink-900">{item.title}</span>

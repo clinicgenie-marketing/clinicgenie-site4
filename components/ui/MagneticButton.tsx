@@ -15,7 +15,7 @@ type Size = "sm" | "md" | "lg";
 type Tone = "dark" | "light";
 
 const BASE =
-  "group relative inline-flex items-center justify-center rounded-pill font-sans font-semibold tracking-[0.01em] transition-[box-shadow,background-color,color] duration-ui ease-out-soft focus-visible:outline-none disabled:opacity-50";
+  "group relative inline-flex max-w-full items-center justify-center rounded-pill text-center font-sans font-semibold tracking-[0.01em] transition-[box-shadow,background-color,color] duration-ui ease-out-soft focus-visible:outline-none disabled:opacity-50";
 
 const PRIMARY: Record<Size, string> = {
   sm: "btn-cta btn-cta-sm hover:-translate-y-0.5",
@@ -208,7 +208,7 @@ export function MagneticButton({
         <motion.span
           ref={ref as React.RefObject<HTMLSpanElement>}
           style={{ x, y }}
-          className={cn("inline-block", showMagicSparkle && "overflow-visible")}
+          className={cn("inline-block max-w-full", showMagicSparkle && "overflow-visible")}
         >
           <Link
             href={href}

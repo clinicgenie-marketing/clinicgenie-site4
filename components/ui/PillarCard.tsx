@@ -74,7 +74,7 @@ export function PillarCard({
     <Link
       href={href}
       onPointerEnter={() => pulse()}
-      className="glass group relative flex flex-col gap-4 overflow-hidden rounded-2xl p-7 transition-[transform,box-shadow] duration-ui ease-out-soft hover:-translate-y-1.5 hover:shadow-glow-md motion-reduce:hover:translate-y-0 sm:p-8"
+      className="glass group relative flex flex-col gap-4 overflow-hidden rounded-2xl p-6 transition-[transform,box-shadow] duration-ui ease-out-soft hover:-translate-y-1.5 hover:shadow-glow-md motion-reduce:hover:translate-y-0 sm:p-8"
       style={{ ["--accent" as string]: accent }}
     >
       {/* hover bloom */}
@@ -98,7 +98,7 @@ export function PillarCard({
         </span>
       )}
       {/* header row: icon + number */}
-      <div className="flex items-center gap-3">
+      <div className="flex items-center gap-4">
         {icon && (
           <span
             className="grid h-12 w-12 shrink-0 place-items-center rounded-xl transition-transform duration-300 group-hover:scale-110"
@@ -115,7 +115,7 @@ export function PillarCard({
       </div>
       <h3 className="font-display text-h4 text-onDark">{title}</h3>
       <p className="text-sm leading-relaxed text-onDark-muted">{blurb}</p>
-      <span className="mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-medium text-genie-300 transition-transform duration-ui group-hover:gap-2.5">
+      <span className="mt-auto inline-flex items-center gap-2 pt-2 text-sm font-medium text-genie-300 transition-transform duration-ui group-hover:gap-3">
         Explore
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />

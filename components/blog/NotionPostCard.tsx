@@ -27,7 +27,7 @@ export function NotionPostCard({ post }: { post: NotionPost }) {
           )}
         </div>
 
-        <div className="flex flex-1 flex-col gap-3">
+        <div className="flex flex-1 flex-col gap-4">
           <GenieTipMeta
             date={post.date}
             dateLabel={post.dateLabel}

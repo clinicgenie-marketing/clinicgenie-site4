@@ -17,13 +17,13 @@ function PillarDiagram({ count }: { count: number }) {
 
   return (
     <ul
-      className="grid list-none grid-cols-2 gap-3 sm:grid-cols-3"
+      className="grid list-none grid-cols-2 gap-4 sm:grid-cols-3"
       aria-label={`${count} treatment pillars`}
     >
       {items.map((label) => (
         <li
           key={label}
-          className="flex flex-col gap-2 rounded-2xl border border-hairline-light bg-white px-4 py-5"
+          className="flex flex-col gap-2 rounded-2xl border border-hairline-light bg-white px-4 py-6"
         >
           <span className="font-display text-h3 font-normal tabular-nums text-genie-600">
             {label}
@@ -102,10 +102,10 @@ export function WorkstreamList({ study }: { study: CaseStudy }) {
     <Section
       id="granted-wish"
       tone="light"
-      className="-mt-8 overflow-clip pb-20 pt-28 md:-mt-11 md:pb-32 md:pt-40 ![background:white]"
+      className="-mt-8 overflow-clip pb-20 pt-20 sm:pt-24 md:-mt-11 md:pb-32 md:pt-40 ![background:white]"
     >
       <Container size="wide" className="max-w-[90rem]">
-        <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,0.6fr)_minmax(0,0.4fr)] lg:gap-12">
+        <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,0.6fr)_minmax(0,0.4fr)] lg:gap-12">
           <div className="flex flex-col gap-8 lg:sticky lg:top-32">
             <SectionHeading
               kicker="What we worked on"

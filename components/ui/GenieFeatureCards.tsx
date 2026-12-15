@@ -47,11 +47,11 @@ export function GenieFeatureCards({
         <Reveal>
           <header className={cn(styles.header, "max-w-2xl", headerClassName)}>
             <LandingKicker>{kicker}</LandingKicker>
-            <LandingHeading highlight={highlight} className="text-center">
+            <LandingHeading highlight={highlight} className="mt-2 text-center">
               {title}
             </LandingHeading>
             {subtitle ? (
-              <LandingBody className={subtitleClassName}>{subtitle}</LandingBody>
+              <LandingBody className={cn("mt-4", subtitleClassName)}>{subtitle}</LandingBody>
             ) : null}
           </header>
         </Reveal>

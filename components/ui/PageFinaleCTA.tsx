@@ -33,7 +33,7 @@ export function PageFinaleCTA({
 }) {
   return (
     <section className="pb-16 pt-16 lg:pb-20">
-      <div className="mx-auto flex w-full max-w-wide flex-col items-center gap-7 px-[var(--page-pad)] text-center">
+      <div className="mx-auto flex w-full max-w-wide flex-col items-center gap-6 px-[var(--page-pad)] text-center">
         <Reveal className="flex w-full flex-col items-center">
           <LandingKicker light>{kicker}</LandingKicker>
         </Reveal>

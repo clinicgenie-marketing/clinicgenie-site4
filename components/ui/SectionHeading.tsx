@@ -74,7 +74,7 @@ export function SectionHeading({
   return (
     <div
       className={cn(
-        "flex flex-col gap-4",
+        "flex flex-col",
         centerAll && "items-center text-center",
         centerDesktopLeftMobile && "items-start text-left lg:items-center lg:text-center",
         leftDesktopCenterMobile && "max-lg:items-center max-lg:text-center lg:items-start lg:text-left",
@@ -88,7 +88,7 @@ export function SectionHeading({
           </Kicker>
         </Reveal>
       )}
-      <Reveal variant="up" delay={0.05}>
+      <Reveal variant="up" delay={0.05} className={kicker ? "mt-2" : undefined}>
         <Tag
           className={cn(
             SIZE[as],
@@ -104,7 +104,7 @@ export function SectionHeading({
         </Tag>
       </Reveal>
       {hasSubheading && (
-        <Reveal variant="up" delay={0.1}>
+        <Reveal variant="up" delay={0.1} className="mt-4">
           <p
             className={cn(
               "font-display text-body font-normal text-pretty max-w-sm sm:max-w-[75%] lg:text-h6 xl:text-subtitle",
@@ -119,9 +119,10 @@ export function SectionHeading({
         </Reveal>
       )}
       {bodyText && (
-        <Reveal variant="up" delay={hasSubheading ? 0.14 : 0.12}>
+        <Reveal variant="up" delay={hasSubheading ? 0.14 : 0.12} className="mt-4">
           <p
             className={cn(
+              "desc-p1",
               as === "h1" ? "text-body" : "text-body lg:text-lead",
               tone === "dark" ? "text-onDark-muted" : "text-ink-700",
               centerAll && "mx-auto",

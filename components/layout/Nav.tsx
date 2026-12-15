@@ -109,10 +109,10 @@ export function Nav() {
         />
         <nav
           className={cn(
-            "relative z-10 grid w-full grid-cols-[1fr_auto] items-center gap-3 bg-transparent transition-colors duration-ui",
-            "px-[var(--page-pad)] py-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))]",
+            "relative z-10 grid w-full grid-cols-[1fr_auto] items-center gap-4 bg-transparent transition-colors duration-ui",
+            "px-[var(--page-pad)] py-2 pt-[calc(0.5rem+env(safe-area-inset-top,0px))]",
             /* Desktop — transparent three-zone bar, no glass */
-            "lg:grid-cols-[1fr_auto_1fr] lg:max-w-wide lg:gap-4 lg:px-6 lg:py-3 lg:pt-3"
+            "lg:grid-cols-[1fr_auto_1fr] lg:max-w-wide lg:gap-4 lg:px-6 lg:py-4 lg:pt-4"
           )}
         >
           <div className="justify-self-start">

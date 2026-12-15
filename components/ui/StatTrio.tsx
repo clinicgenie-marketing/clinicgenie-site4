@@ -26,7 +26,7 @@ export function StatTrio({ stats, tone = "dark" }: { stats: Stat[]; tone?: "dark
         <RevealItem
           key={i}
           className={cn(
-            "flex flex-col gap-2 p-7 text-center sm:p-8",
+            "flex flex-col gap-2 p-6 text-center sm:p-8",
             dark ? "bg-white/[0.04]" : "bg-white"
           )}
         >

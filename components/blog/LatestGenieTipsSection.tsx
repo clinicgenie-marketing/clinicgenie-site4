@@ -25,12 +25,12 @@ export function LatestGenieTipsSection({ posts }: LatestGenieTipsSectionProps) {
         </p>
         <h2
           id="latest-genie-tips-heading"
-          className="mt-3 font-display text-h2 text-ink-900"
+          className="mt-4 font-display text-h2 text-ink-900"
         >
           Latest insights and trends.
         </h2>
 
-        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {posts.map((post) => (
             <li key={post.id}>
               <NotionPostCard post={post} />

@@ -180,14 +180,14 @@ export function ProcessSteps({ steps, tone = "dark" }: { steps: Step[]; tone?: "
         transition={{ duration: 1.1, ease: ease.glide }}
         style={{ boxShadow: "0 0 12px rgba(108,186,217,0.6)" }}
       />
-      <ol className="grid gap-8 md:grid-cols-3 md:gap-6">
+      <ol className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-6">
         {steps.map((s, i) => {
           const visuals = STEP_VISUALS[s.n];
           const isHovered = hoveredStep === s.n;
           return (
             <motion.li
               key={s.n}
-              className="relative flex flex-col gap-3"
+              className="relative flex flex-col gap-4"
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-15% 0px" }}
@@ -248,7 +248,7 @@ export function ProcessSteps({ steps, tone = "dark" }: { steps: Step[]; tone?: "
 
               <p className={cn("text-sm leading-relaxed", isDark ? "text-onDark-muted" : "text-ink-700")}>{s.body}</p>
               {s.deliverable && (
-                <p className={cn("mt-1 flex flex-col gap-0.5 text-sm", isDark ? "text-genie-300" : "text-genie-700")}>
+                <p className={cn("mt-1 flex flex-col gap-1 text-sm", isDark ? "text-genie-300" : "text-genie-700")}>
                   <span className={cn("font-sans text-xs uppercase tracking-wider", isDark ? "text-genie-400" : "text-genie-700")}>
                     Deliverable
                   </span>

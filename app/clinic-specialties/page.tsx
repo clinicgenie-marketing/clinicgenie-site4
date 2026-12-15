@@ -104,7 +104,7 @@ export default function ClinicSpecialtiesPage() {
               subtitle="Each specialty is tuned to how patients in your field find, trust, and decide, not a generic marketing package."
               align="center"
             />
-            <RevealGroup className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
               {SPECIALTY_HUBS.map((hub, index) => (
                 <RevealItem key={hub.slug} className="h-full">
                   <SpecialtyHubCard hub={hub} sparkleIndex={index} />
@@ -117,7 +117,7 @@ export default function ClinicSpecialtiesPage() {
 
       <LandingSection
         tone="white"
-        className={cn("pt-24 pb-0", specialistSectionStyles.sectionShell)}
+        className={cn("pt-12 pb-0 sm:pt-16 lg:pt-24", specialistSectionStyles.sectionShell)}
         containerClassName="relative z-10 flex flex-col gap-16"
         backdrop={<SpecialistClinicsBackdrop />}
       >

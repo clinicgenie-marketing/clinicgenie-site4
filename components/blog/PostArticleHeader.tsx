@@ -17,7 +17,7 @@ function MetaDot() {
 
 export function PostArticleHeader({ post }: { post: Post }) {
   return (
-    <header className="flex w-full flex-col gap-5">
+    <header className="flex w-full flex-col gap-6">
       <BackLink href="/genie-tips" label="Genie Tips" />
 
       <h1 className="font-display text-h1 text-balance text-ink-900">{post.title}</h1>
@@ -25,7 +25,7 @@ export function PostArticleHeader({ post }: { post: Post }) {
       <p className="text-lead text-pretty text-ink-700">{post.dek}</p>
 
       <div className="flex flex-wrap items-center gap-y-2 text-sm text-ink-500">
-        <div className="flex items-center gap-2.5 text-ink-900">
+        <div className="flex items-center gap-2 text-ink-900">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/brand/brandmark.svg"

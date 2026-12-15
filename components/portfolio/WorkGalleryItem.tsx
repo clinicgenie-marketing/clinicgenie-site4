@@ -60,7 +60,7 @@ export function WorkGalleryItem({ work, index }: WorkGalleryItemProps) {
         aria-hidden={showWorkMedia}
       >
         <span className={styles.sheen} aria-hidden="true" />
-        <div className="relative z-10 flex min-h-0 flex-1 items-center justify-center px-3 sm:px-8">
+        <div className="relative z-10 flex min-h-0 flex-1 items-center justify-center px-4 sm:px-8">
           <div className={styles.logoFrame}>
             <Image
               src={work.logo}
@@ -76,7 +76,7 @@ export function WorkGalleryItem({ work, index }: WorkGalleryItemProps) {
             />
           </div>
         </div>
-        <p className="relative z-10 line-clamp-2 px-3 pb-3 text-center font-display text-xs font-semibold leading-snug tracking-tight text-ink-500 sm:px-8 sm:pb-5 sm:text-base sm:leading-none">
+        <p className="relative z-10 px-4 pb-4 text-center font-display text-xs font-semibold leading-snug tracking-tight text-ink-500 sm:px-8 sm:pb-6 sm:text-base sm:leading-none">
           {work.title}
         </p>
       </div>
@@ -105,7 +105,7 @@ export function WorkGalleryItem({ work, index }: WorkGalleryItemProps) {
             />
           ))}
 
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-night-950/90 via-night-950/40 to-transparent px-5 pb-5 pt-20">
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-night-950/90 via-night-950/40 to-transparent px-6 pb-6 pt-20">
             <p className="font-display text-base font-semibold tracking-tight text-onDark">
               {work.title}
             </p>

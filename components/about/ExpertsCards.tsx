@@ -51,7 +51,7 @@ export function ExpertsCards() {
 
   return (
     <motion.ul
-      className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-5"
+      className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 xl:gap-6"
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, margin: "-10% 0px" }}
@@ -68,8 +68,8 @@ export function ExpertsCards() {
             <article
               className={cn(
                 "glass relative grid h-full min-h-64 w-full grid-cols-1 overflow-hidden rounded-2xl",
-                "grid-rows-[4rem_3rem_1fr] gap-3 px-6 py-6 transition-shadow duration-ui",
-                "hover:shadow-glow-sm sm:min-h-72 sm:grid-rows-[4.5rem_3.25rem_1fr] sm:gap-4 sm:px-7 sm:py-7"
+                "grid-rows-[4rem_3rem_1fr] gap-4 px-6 py-6 transition-shadow duration-ui",
+                "hover:shadow-glow-sm sm:min-h-72 sm:grid-rows-[4.5rem_3.25rem_1fr] sm:gap-4 sm:px-6 sm:py-6"
               )}
             >
               <h3 className="line-clamp-3 w-full font-display text-[20px] font-semibold leading-snug tracking-tight text-onDark lg:text-lg">

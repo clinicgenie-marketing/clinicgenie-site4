@@ -37,7 +37,7 @@ export function Footer() {
   return (
     <footer className="relative overflow-hidden surface-footer pb-10 pt-14 text-onDark lg:pb-12 lg:pt-16">
       <Container size="wide" className="flex flex-col gap-10 lg:gap-12">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           {/* Brand */}
           <div className="flex flex-col gap-4 lg:col-span-5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -69,12 +69,12 @@ export function Footer() {
             <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-onDark/50">
               Explore
             </h3>
-            <ul className="mt-5 flex flex-col gap-2.5">
+            <ul className="mt-6 flex flex-col gap-2">
               {companyLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="font-sans text-base text-onDark/85 transition-colors hover:text-onDark"
+                    className="font-sans text-base text-onDark/85 transition-colors hover:text-genie-300"
                   >
                     {link.label}
                   </Link>
@@ -85,7 +85,7 @@ export function Footer() {
                   href="https://clinic-genie-stimulation.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-sans text-base text-onDark/85 transition-colors hover:text-onDark"
+                  className="font-sans text-base text-onDark/85 transition-colors hover:text-genie-300"
                 >
                   Clinic Genie Simulation
                 </a>
@@ -99,11 +99,11 @@ export function Footer() {
               <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-onDark/50">
                 Contact
               </h3>
-              <ul className="mt-5 flex flex-col gap-3">
+              <ul className="mt-6 flex flex-col gap-4">
                 <li>
                   <a
                     href={`mailto:${SITE.email}`}
-                    className="font-sans text-base text-onDark/85 transition-colors hover:text-onDark"
+                    className="font-sans text-base text-onDark/85 transition-colors hover:text-genie-300"
                   >
                     {SITE.email}
                   </a>
@@ -155,7 +155,7 @@ export function Footer() {
         <div className="flex flex-col gap-4 border-t border-white/10 pt-6 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4 sm:gap-y-2">
             <p className="font-sans text-sm text-onDark/65">
-              <Link href="/terms-privacy" className="transition-colors hover:text-onDark">
+              <Link href="/terms-privacy" className="transition-colors hover:text-genie-300">
                 Terms &amp; Privacy
               </Link>
             </p>

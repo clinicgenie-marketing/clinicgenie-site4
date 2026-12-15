@@ -25,7 +25,7 @@ export default function ErrorPage({ error, reset }: ErrorPageProps) {
 
   return (
     <Section tone="light" className="min-h-[56vh] bg-none py-16 md:py-24">
-      <Container size="wide" className="flex flex-col items-center gap-7 text-center">
+      <Container size="wide" className="flex flex-col items-center gap-6 text-center">
         <p className="font-mono text-kicker uppercase text-genie-600">Something went wrong</p>
         <h1 className="max-w-3xl font-display text-h2 font-semibold text-balance text-ink-900">
           This page could not load
@@ -43,11 +43,11 @@ export default function ErrorPage({ error, reset }: ErrorPageProps) {
           </MagneticButton>
         </div>
         <nav aria-label="Helpful paths">
-          <ul className="flex flex-col items-center gap-3 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-y-2">
+          <ul className="flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-y-2">
             {HELPFUL_PATHS.map((path, index) => (
               <li key={path.href} className="flex items-center">
                 {index > 0 ? (
-                  <span aria-hidden="true" className="mx-3 hidden text-ink-400 sm:inline">
+                  <span aria-hidden="true" className="mx-4 hidden text-ink-400 sm:inline">
                     ·
                   </span>
                 ) : null}

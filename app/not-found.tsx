@@ -45,13 +45,13 @@ export default function NotFound() {
       <Section tone="dark" className="bg-cg-teal-20 bg-none py-10 md:py-14">
         <Container>
           <nav aria-label="Helpful paths">
-            <ul className="flex flex-col items-center gap-3 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-y-2">
+            <ul className="flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-y-2">
               {HELPFUL_PATHS.map((path, index) => (
                 <li key={path.href} className="flex items-center">
                   {index > 0 ? (
                     <span
                       aria-hidden="true"
-                      className="mx-3 hidden text-onDark/40 sm:inline"
+                      className="mx-4 hidden text-onDark/40 sm:inline"
                     >
                       ·
                     </span>

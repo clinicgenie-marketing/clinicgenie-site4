@@ -102,7 +102,7 @@ export default async function HomePage() {
       </LandingSection>
 
       {/* 3 — Marketing metrics */}
-      <LandingSection tone="white" className="pb-32 pt-24" containerClassName="flex flex-col">
+      <LandingSection tone="white" className="pb-20 pt-12 sm:pb-24 sm:pt-16 lg:pb-32 lg:pt-24" containerClassName="flex flex-col">
         <Reveal>
           <div className="flex flex-col items-center gap-10 text-center">
             <LandingKicker>Marketing metrics</LandingKicker>
@@ -128,7 +128,7 @@ export default async function HomePage() {
       <ClinicGenieGap />
 
       {/* 5 — Eight Wishes: cyan band, sticky stacked cards */}
-      <LandingSection id="wishes" tone="cyan" className="py-24" containerClassName="flex flex-col">
+      <LandingSection id="wishes" tone="cyan" className="pb-20 pt-12 sm:pb-24 sm:pt-16 lg:py-24" containerClassName="flex flex-col">
         <WishStack
           pillars={CORE_PILLARS}
           chips={WISH_CHIPS}
@@ -165,7 +165,7 @@ export default async function HomePage() {
       <LandingSection
         tone="white"
         navTheme="dark"
-        className="relative z-[1] overflow-hidden rounded-b-2xl bg-[#062D36] pb-36 pt-24 text-onDark lg:rounded-b-[44px]"
+        className="relative z-[1] overflow-hidden rounded-b-2xl bg-[#062D36] pb-20 pt-20 text-onDark sm:pb-24 sm:pt-24 lg:rounded-b-[44px] lg:pb-36"
         containerClassName="flex flex-col gap-12"
       >
         <Reveal>
@@ -192,7 +192,7 @@ export default async function HomePage() {
       </LandingSection>
 
       {/* 8 — Clinic specialties */}
-      <Section id="clinic-specialties" tone="light" className="-mt-8 pb-24 pt-32 md:-mt-11 md:pt-36">
+      <Section id="clinic-specialties" tone="light" className="-mt-8 pb-24 pt-20 sm:pt-24 md:-mt-11 md:pt-36">
         <Container className="flex flex-col gap-12">
           <LandingIntro
             kicker="Clinic Specialties"
@@ -200,7 +200,7 @@ export default async function HomePage() {
             highlight="specialty"
             subtitle="Each specialty is tuned to how patients in your field find, trust, and decide, not a generic marketing package."
           />
-          <RevealGroup className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {getPublishedSpecialtyHubs().map((hub, index) => (
               <RevealItem key={hub.slug} className="h-full">
                 <SpecialtyHubCard hub={hub} sparkleIndex={index} />
@@ -215,7 +215,7 @@ export default async function HomePage() {
       </Reveal>
 
       {/* 9 — Compliance: three cards in one row, CTA below */}
-      <LandingSection tone="white" className="py-24" containerClassName="flex flex-col gap-12">
+      <LandingSection tone="white" className="py-12 sm:py-16 lg:py-24" containerClassName="flex flex-col gap-12">
         <Reveal>
           <LandingIntro
             kicker="Magic with a Conscience"
@@ -237,7 +237,7 @@ export default async function HomePage() {
       <LandingSection
         id="genie-tips"
         navTheme="dark"
-        className="bg-night-900 py-24 text-onDark"
+        className="bg-night-900 py-12 text-onDark sm:py-16 lg:py-24"
         containerClassName="flex flex-col gap-10"
       >
         <div className="flex flex-col gap-6">
@@ -255,14 +255,14 @@ export default async function HomePage() {
             </LandingBody>
             <Link
               href="/genie-tips"
-              className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-white/90 transition-colors hover:text-white"
+              className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-white/90 transition-colors hover:text-white"
             >
               Read the Genie&apos;s Tips <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>
         {insightPosts.length > 0 ? (
-          <RevealGroup className="grid gap-5 md:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {insightPosts.map((post) => (
               <RevealItem key={post.id} className="h-full">
                 <InsightPreviewCard post={post} />
@@ -275,7 +275,7 @@ export default async function HomePage() {
       {/* 11 — Final CTA */}
       <PageFinale backdropClassName="bg-night-900">
         <section className="pb-16 pt-16 lg:pb-20">
-          <div className="mx-auto flex max-w-wide flex-col items-center gap-7 px-[var(--page-pad)] text-center">
+          <div className="mx-auto flex max-w-wide flex-col items-center gap-6 px-[var(--page-pad)] text-center">
             <Reveal>
               <LandingKicker light>Make your first wish</LandingKicker>
             </Reveal>

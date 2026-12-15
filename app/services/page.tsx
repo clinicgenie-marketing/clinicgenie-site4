@@ -83,7 +83,7 @@ export default function ServicesPage() {
       <LandingSection
         id="compliance"
         tone="white"
-        className="py-24"
+        className="py-12 sm:py-16 lg:py-24"
         containerClassName="flex flex-col gap-12"
       >
         <Reveal>

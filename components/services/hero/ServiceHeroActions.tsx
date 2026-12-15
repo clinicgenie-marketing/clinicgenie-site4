@@ -51,7 +51,7 @@ export function ServiceHeroActions({
 }) {
   if (layout === "desktop") {
     return (
-      <div className="flex w-full flex-col flex-wrap items-stretch gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
+      <div className="flex w-full flex-col flex-wrap items-stretch gap-4 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
         <MagneticButton href={primaryCta.href} size="md" withMiniOrb>
           {primaryCta.label}
         </MagneticButton>

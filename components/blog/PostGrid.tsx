@@ -34,7 +34,7 @@ export function PostGrid() {
   return (
     <div className="flex flex-col gap-10">
       {/* Filter chips */}
-      <div role="group" aria-label="Filter Genie Tips by category" className="flex flex-wrap justify-center gap-2.5">
+      <div role="group" aria-label="Filter Genie Tips by category" className="flex flex-wrap justify-center gap-2">
         {FILTERS.map((filter) => {
           const isActive = filter === active;
           return (
@@ -64,7 +64,7 @@ export function PostGrid() {
 
       {/* Re-flow grid */}
       <LayoutGroup>
-        <motion.div layout className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <motion.div layout className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {posts.map((post) => (
               <motion.div

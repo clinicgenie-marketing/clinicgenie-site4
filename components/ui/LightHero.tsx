@@ -127,7 +127,7 @@ export function LightHero({
         tone={copyTone}
         align={centered ? "center" : "left"}
         mobileAlign={mobileAlign}
-        className="gap-5"
+        className="gap-6"
         titleClassName={titleClassName}
         subtitleClassName={subtitleClassName}
       />
@@ -137,7 +137,7 @@ export function LightHero({
     primaryCta || secondaryCta ? (
       <div
         className={cn(
-          "flex flex-col flex-wrap items-center gap-5 sm:flex-row sm:gap-4",
+          "flex flex-col flex-wrap items-center gap-6 sm:flex-row sm:gap-4",
           centered && mobileCentered && "justify-center",
           centered && !mobileCentered && "justify-start lg:justify-center",
           !centered && "justify-center lg:justify-start"

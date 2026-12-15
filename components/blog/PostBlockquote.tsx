@@ -11,7 +11,7 @@ export function PostBlockquote({
   return (
     <blockquote
       className={cn(
-        "flex flex-col items-center gap-5 rounded-lg bg-cg-teal-5 px-8 py-10 text-center sm:px-12 sm:py-12",
+        "flex flex-col items-center gap-6 rounded-lg bg-cg-teal-5 px-8 py-10 text-center sm:px-12 sm:py-12",
         className
       )}
     >

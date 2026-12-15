@@ -7,7 +7,7 @@ import type { CaseStudy } from "@/lib/data/portfolio";
 
 function SnapshotItem({ label, value }: { label: string; value: string }) {
   return (
-    <div className="flex flex-col gap-1.5">
+    <div className="flex flex-col gap-2">
       <dt>
         <Kicker tone="dark">{label}</Kicker>
       </dt>
@@ -24,10 +24,10 @@ export function CaseStudySnapshot({ study }: { study: CaseStudy }) {
           kicker="Project snapshot"
           title="The brief at a glance"
           highlight="glance"
-          className="gap-3"
+          className="gap-4"
         />
         <Reveal variant="up">
-          <dl className="grid gap-5 sm:grid-cols-2 sm:gap-x-10 sm:gap-y-6">
+          <dl className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-x-10 sm:gap-y-6">
             <SnapshotItem label="Clinic type" value={study.snapshot.clinicType} />
             <SnapshotItem label="Project focus" value={study.snapshot.projectFocus} />
             <SnapshotItem label="Main challenge" value={study.snapshot.mainChallenge} />

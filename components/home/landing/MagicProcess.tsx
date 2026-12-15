@@ -154,13 +154,13 @@ function ProcessCard({
   return (
     <article
       className={cn(
-        "flex flex-row items-start gap-3 text-left lg:flex-col lg:items-center lg:gap-4 lg:text-center",
+        "flex flex-row items-start gap-4 text-left lg:flex-col lg:items-center lg:gap-4 lg:text-center",
         className
       )}
     >
       <MagicNumber n={step.n} title={step.title} active={active} circleRef={circleRef} compact={compact} />
       <motion.div
-        className="flex min-w-0 flex-1 flex-col gap-1.5 lg:flex-none lg:gap-2"
+        className="flex min-w-0 flex-1 flex-col gap-2 lg:flex-none lg:gap-2"
         style={reduced || compact ? undefined : { opacity, y }}
       >
         <h3 className={cn("font-display text-h4", dark ? "text-white" : "text-ink-900")}>{step.title}</h3>
@@ -173,7 +173,7 @@ function ProcessCard({
           {step.body}
         </p>
         {step.deliverable && (
-          <div className={cn("mt-2 w-full rounded-2xl p-5 text-left", dark ? "glass" : "border border-[#E6EEF1] bg-white shadow-card")}>
+          <div className={cn("mt-2 w-full rounded-2xl p-6 text-left", dark ? "glass" : "border border-[#E6EEF1] bg-white shadow-card")}>
             <p className={cn("text-sm font-semibold", dark ? "text-onDark" : "text-ink-900")}>Deliverable</p>
             <p className={cn("mt-1 text-sm", dark ? "text-onDark-muted" : "text-ink-700")}>{step.deliverable}</p>
           </div>
@@ -400,7 +400,7 @@ export function MagicProcess({
             )}
           </motion.svg>
 
-          <div className={cn("relative grid grid-cols-1 items-start gap-3 lg:grid-cols-2 lg:gap-8 xl:grid-cols-5 xl:gap-4", styles.stepsGrid)}>
+          <div className={cn("relative grid grid-cols-1 items-start gap-4 lg:grid-cols-2 lg:gap-8 xl:grid-cols-5 xl:gap-4", styles.stepsGrid)}>
             {steps.map((step, index) => (
               <ProcessCard
                 key={step.n}

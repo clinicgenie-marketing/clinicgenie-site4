@@ -244,7 +244,7 @@ export default function PillarPage({ params }: { params: { slug: string } }) {
                 align="center"
                 titleClassName="max-w-none max-lg:max-w-xs"
               />
-              <RevealGroup className="grid gap-5 md:grid-cols-3">
+              <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-3">
                 {pillar.wishes.map((wish) => (
                   <RevealItem key={wish.title} className="h-full">
                     <FeatureInfoCard
@@ -302,7 +302,7 @@ export default function PillarPage({ params }: { params: { slug: string } }) {
       {isFindClinic ? (
         <LandingSection
           tone="white"
-          className="py-24"
+          className="py-12 sm:py-16 lg:py-24"
           containerClassName="flex flex-col gap-12"
         >
           <Reveal>
@@ -311,7 +311,7 @@ export default function PillarPage({ params }: { params: { slug: string } }) {
               <LandingBody>{pillar.grantedIntro}</LandingBody>
             </div>
           </Reveal>
-          <RevealGroup className="grid gap-5 md:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {pillar.grantedWishes.map((wish) => (
               <RevealItem key={wish.name} className="h-full">
                 <CoverInfoCard
@@ -376,7 +376,7 @@ export default function PillarPage({ params }: { params: { slug: string } }) {
       <LandingSection
         id="compliance"
         tone="cyan"
-        className="py-24"
+        className="py-12 sm:py-16 lg:py-24"
         containerClassName="flex flex-col gap-12"
       >
         <Reveal>

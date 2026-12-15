@@ -127,7 +127,7 @@ export function ServiceHero({
           </div>
 
           <motion.div
-            className={cn(styles.body, "flex flex-col gap-3")}
+            className={cn(styles.body, "desc-p1 flex flex-col gap-4")}
             {...enter(t.description)}
           >
             {description.map((para) => (

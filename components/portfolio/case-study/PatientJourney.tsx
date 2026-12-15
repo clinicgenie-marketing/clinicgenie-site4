@@ -80,7 +80,7 @@ function ArchitecturePath({
   const isClear = tone === "clear";
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className="flex flex-col gap-6">
       <Kicker tone="light">{label}</Kicker>
       <ol className="flex list-none flex-col" aria-label={`${label} website path`}>
         {steps.map((step, index) => {
@@ -157,7 +157,7 @@ export function PatientJourney({ study }: { study: CaseStudy }) {
           <JourneyFlow steps={study.journey.flow} />
         </Reveal>
 
-        <div className="grid gap-10 border-t border-hairline-light pt-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid grid-cols-1 gap-10 border-t border-hairline-light pt-12 lg:grid-cols-2 lg:gap-16">
           <ArchitecturePath label="Before" steps={beforeSteps} tone="muted" />
           <ArchitecturePath label="After" steps={afterSteps} tone="clear" />
         </div>

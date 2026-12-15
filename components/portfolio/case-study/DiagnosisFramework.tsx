@@ -51,7 +51,7 @@ export function DiagnosisFramework({
   return (
     <Section
       tone="dark"
-      className="relative z-10 overflow-hidden rounded-b-2xl bg-[#062D36] py-24 text-onDark lg:rounded-b-[44px] md:py-24"
+      className="relative z-10 overflow-hidden rounded-b-2xl bg-[#062D36] py-20 text-onDark sm:py-24 lg:rounded-b-[44px]"
     >
       <Container className="flex flex-col gap-12">
         <Reveal>
@@ -66,7 +66,7 @@ export function DiagnosisFramework({
 
         <div className="relative">
           <motion.ul
-            className="relative z-10 grid list-none grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
+            className="relative z-10 grid list-none grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-10% 0px" }}
@@ -89,7 +89,7 @@ export function DiagnosisFramework({
                     variants={lensShineVariants}
                   />
                 )}
-                <article className="relative z-[2] flex flex-1 flex-col gap-2 px-5 py-5 sm:px-8 sm:py-6">
+                <article className="relative z-[2] flex flex-1 flex-col gap-2 px-6 py-6 sm:px-8 sm:py-6">
                   <h3 className="font-display text-base font-semibold text-onDark">
                     {lens.title}
                   </h3>

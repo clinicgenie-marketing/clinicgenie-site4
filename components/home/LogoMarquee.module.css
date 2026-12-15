@@ -13,7 +13,7 @@
   display: flex;
   width: max-content;
   align-items: center;
-  padding-block: 0.625rem;
+  padding-block: 0.5rem;
   /* Two identical copies; shifting by exactly -50% loops seamlessly. */
   animation: marquee-left var(--marquee-duration, 36s) linear infinite;
 }
@@ -24,7 +24,7 @@
 
 .item {
   /* Spacing baked into each item (no flex gap) so the -50% loop is seamless. */
-  padding: 0 clamp(1.5rem, 3.5vw, 3.25rem);
+  padding: 0 clamp(1.5rem, 3.5vw, 3rem);
 }
 
 @keyframes marquee-left {
@@ -41,7 +41,7 @@
     animation: none;
     flex-wrap: wrap;
     justify-content: center;
-    row-gap: 0.75rem;
+    row-gap: 1rem;
     width: 100%;
   }
   .item[data-clone="true"] {

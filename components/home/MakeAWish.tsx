@@ -113,13 +113,13 @@ export function MakeAWish({
 
   const fieldShellClass = cn(
     "group flex w-full min-w-0 items-center gap-0 overflow-hidden rounded-pill transition-[gap,box-shadow,border-color] duration-200 hover:gap-2 focus-within:gap-2",
-    isStacked ? "gap-1.5 py-2 pl-3 pr-3" : "p-2 pl-5",
+    isStacked ? "gap-2 py-2 pl-4 pr-4" : "p-2 pl-6",
     isLight
       ? cn(
           "glass-light focus-within:border-[#54B9CE]/45",
           !isStacked && "shadow-glass-light"
         )
-      : "glass pl-5"
+      : "glass pl-6"
   );
 
   const inputBlock = (
@@ -159,7 +159,7 @@ export function MakeAWish({
               aria-hidden="true"
               className={cn(
                 "pointer-events-none absolute inset-y-0 left-0 flex items-center py-2 text-[0.8125rem]",
-                isStacked ? "whitespace-nowrap pr-1" : "truncate py-2.5 text-[0.9375rem]",
+                isStacked ? "whitespace-nowrap pr-1" : "truncate py-2 text-[0.9375rem]",
                 isLight ? "text-[#A8B4B8]" : "text-onDark-faint"
               )}
               initial={
@@ -183,7 +183,7 @@ export function MakeAWish({
           aria-label={PLACEHOLDER}
           className={cn(
             "w-full min-w-0 bg-transparent focus:outline-none",
-            isStacked ? "py-2 text-[0.8125rem]" : "py-2.5 text-[0.9375rem]",
+            isStacked ? "py-2 text-[0.8125rem]" : "py-2 text-[0.9375rem]",
             isLight ? "text-ink-900" : "text-onDark"
           )}
         />
@@ -223,7 +223,7 @@ export function MakeAWish({
   };
 
   return (
-    <div className={cn("flex w-full min-w-0 flex-col", isStacked ? "gap-0" : "gap-3", className)}>
+    <div className={cn("flex w-full min-w-0 flex-col", isStacked ? "gap-0" : "gap-4", className)}>
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -232,7 +232,7 @@ export function MakeAWish({
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
         className={cn(
-          isStacked ? "flex w-full flex-col items-center gap-2.5" : fieldShellClass
+          isStacked ? "flex w-full flex-col items-center gap-2" : fieldShellClass
         )}
       >
         {isStacked ? (
@@ -259,7 +259,7 @@ export function MakeAWish({
                 ask(chip);
               }}
               className={cn(
-                "rounded-pill px-3.5 py-2 text-xs transition-colors",
+                "rounded-pill px-4 py-2 text-xs transition-colors",
                 isLight
                   ? "border border-[#E6EEF1] bg-white text-[#395D66] hover:border-[#54B9CE]/50 hover:text-[#217B8E]"
                   : "border border-white/15 bg-white/5 text-onDark-muted hover:border-genie-400/50 hover:text-onDark"
@@ -292,7 +292,7 @@ export function MakeAWish({
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
               className={cn(
-                "flex flex-col gap-2 rounded-2xl p-5 text-left",
+                "flex flex-col gap-2 rounded-2xl p-6 text-left",
                 isLight
                   ? "border border-[#E6EEF1] bg-white shadow-card"
                   : "glass"

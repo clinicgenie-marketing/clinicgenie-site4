@@ -66,7 +66,7 @@ export function WorksGalleryLayout() {
           >
             <RealFlipHeadline />
           </h1>
-          <p className="max-w-xl text-pretty text-base leading-relaxed text-ink-500 sm:text-lead">
+          <p className="desc-p1 max-w-xl text-pretty text-base leading-relaxed text-ink-500 sm:text-lead">
             A look at the brands, websites and campaigns we&apos;ve conjured for
             specialist clinics across Singapore, and the results that followed.
           </p>
@@ -114,7 +114,7 @@ export function WorksGalleryLayout() {
         <div className="w-full">
           <motion.ul
             layout
-            className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4 xl:gap-7"
+            className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4 xl:gap-6"
           >
             <AnimatePresence mode="popLayout">
               {visibleWorks.map((work, index) => (

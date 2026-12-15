@@ -16,14 +16,14 @@ export function PartnerStrip({
       {intro && <p className="max-w-xl text-lead text-onDark-muted">{intro}</p>}
       <RevealGroup
         className={cn(
-          "grid gap-5",
+          "grid gap-6",
           layout === "satellite" ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-2 lg:grid-cols-4"
         )}
       >
         {partners.map((p) => (
           <RevealItem
             key={p.name}
-            className="group relative flex flex-col gap-3 rounded-2xl border border-[#E6EEF1] bg-white p-6 shadow-card transition-transform duration-ui hover:-translate-y-1 motion-reduce:hover:translate-y-0"
+            className="group relative flex flex-col gap-4 rounded-2xl border border-[#E6EEF1] bg-white p-6 shadow-card transition-transform duration-ui hover:-translate-y-1 motion-reduce:hover:translate-y-0"
           >
             <span
               aria-hidden="true"

@@ -19,7 +19,7 @@ export function GenieTipMeta({
   if (!dateLabel && !category) return null;
 
   return (
-    <div className={cn("flex flex-wrap items-center gap-2.5", className)}>
+    <div className={cn("flex flex-wrap items-center gap-2", className)}>
       {dateLabel ? (
         <time dateTime={date ?? undefined} className="text-sm text-ink-500">
           {dateLabel}
@@ -33,7 +33,7 @@ export function GenieTipMeta({
         ) : (
           <Badge
             variant="secondary"
-            className="bg-cg-mist px-3 text-xs font-medium text-genie-700"
+            className="bg-cg-mist px-4 text-xs font-medium text-genie-700"
           >
             {category}
           </Badge>

@@ -96,7 +96,7 @@ function renderHighlightedTitle(title: string, highlight: string) {
 
   return (
     <>
-      {before}<span className="genie-text whitespace-nowrap">{`${highlight}${punct}`}</span>{rest}
+      {before}<span className="genie-text">{`${highlight}${punct}`}</span>{rest}
     </>
   );
 }
@@ -116,7 +116,7 @@ export function LandingHeading({
 }) {
   const Tag = as;
   const base = cn(
-    "font-display text-balance",
+    "max-w-full font-display text-balance",
     as === "h2" ? "text-h2" : "text-h3",
     light ? "text-white" : "text-[#217B8E]",
     className
@@ -130,7 +130,8 @@ export function LandingHeading({
 }
 
 /** Shared max width for section body paragraphs */
-export const landingParagraphWidth = "max-w-full sm:max-w-[75%]";
+/** Desc P1 role: 75% of the inner content width at every breakpoint (see `.desc-p1` in globals.css). */
+export const landingParagraphWidth = "desc-p1 max-w-full sm:max-w-[75%]";
 
 export function LandingBody({
   children,
@@ -175,14 +176,18 @@ export function LandingIntro({
   kickerVariant?: "pill" | "editorial";
 }) {
   return (
-    <div className="flex flex-col items-center gap-4 text-center">
+    <div className="flex flex-col items-center text-center">
       <LandingKicker light={light} variant={kickerVariant}>
         {kicker}
       </LandingKicker>
-      <LandingHeading highlight={highlight} light={light}>
+      <LandingHeading highlight={highlight} light={light} className="mt-2">
         {title}
       </LandingHeading>
-      {subtitle && <LandingBody light={light}>{subtitle}</LandingBody>}
+      {subtitle && (
+        <LandingBody light={light} className="mt-4">
+          {subtitle}
+        </LandingBody>
+      )}
     </div>
   );
 }
@@ -206,7 +211,7 @@ export function OrbEcho({ className }: { className?: string }) {
 /** Grey stats band under client logos */
 export function StatsPanel({ children }: { children: ReactNode }) {
   return (
-    <div className="surface-panel grid gap-8 px-8 py-12 sm:grid-cols-3 sm:gap-4">
+    <div className="surface-panel grid grid-cols-1 gap-8 px-8 py-12 sm:grid-cols-3 sm:gap-4">
       {children}
     </div>
   );
@@ -285,7 +290,7 @@ export function MetricCell({
   const decimalPlaces = core.includes(".") ? (core.split(".")[1]?.length ?? 0) : 0;
 
   return (
-    <div className="flex flex-col items-center gap-3 px-2 py-2 text-center sm:px-4 lg:px-8 lg:py-4">
+    <div className="flex flex-col items-center gap-4 px-2 py-2 text-center sm:px-4 lg:px-8 lg:py-4">
       <span className="inline-flex items-baseline font-display text-h1 font-bold leading-none tracking-tighter text-[#3A8093]">
         {prefix ? <span className="font-bold leading-none">{prefix}</span> : null}
         <NumberTicker

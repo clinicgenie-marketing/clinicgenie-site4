@@ -185,7 +185,7 @@ export function CoverInfoCard({
         aria-hidden="true"
         className="absolute inset-0 z-[1] bg-gradient-to-t from-night-900 via-night-900/50 to-transparent"
       />
-      <div className="relative z-[1] mt-auto flex flex-col items-start gap-3 p-7 md:p-8">
+      <div className="relative z-[1] mt-auto flex flex-col items-start gap-4 p-6 md:p-8">
         <div className="flex w-full flex-col gap-2">
           <h3 className="font-display text-h4 font-semibold leading-snug text-white">{title}</h3>
           <p className="text-body leading-relaxed text-onDark-muted">{body}</p>

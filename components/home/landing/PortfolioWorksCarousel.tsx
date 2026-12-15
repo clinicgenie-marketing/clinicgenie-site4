@@ -943,7 +943,7 @@ export function PortfolioWorksCarousel({
               <LandingKicker className={styles.introKicker}>{kicker}</LandingKicker>
             ))}
           {heading}
-          <LandingBody className={cn(styles.introBody, showcase && "max-lg:max-w-sm")}>
+          <LandingBody className={cn(styles.introBody, showcase && "sm:max-lg:max-w-sm")}>
             {body}
           </LandingBody>
         </div>

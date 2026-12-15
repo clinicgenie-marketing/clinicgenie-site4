@@ -83,13 +83,13 @@ export default function ContactPage() {
             align="center"
             tone="light"
           />
-          <RevealGroup className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <RevealGroup className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {NEXT_STEPS.map((step, i) => (
               <RevealItem key={step.title} className="h-full">
                 <GlassCard
                   tone="light"
                   radius="2xl"
-                  className="flex h-full flex-col gap-4 p-6 sm:p-7"
+                  className="flex h-full flex-col gap-4 p-6 sm:p-6"
                 >
                   <span
                     aria-hidden="true"
@@ -114,7 +114,7 @@ export default function ContactPage() {
 
       {/* 4 — Before you enquire */}
       <PageFinale backdropClassName="bg-[#f4f7f8]">
-        <section className="py-24">
+        <section className="py-12 sm:py-16 lg:py-24">
           <Container className="flex flex-col items-center gap-8 text-center">
             <LandingKicker light>Before you enquire</LandingKicker>
             <LandingHeading highlight="lamp" light>

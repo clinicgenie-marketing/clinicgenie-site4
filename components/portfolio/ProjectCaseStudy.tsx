@@ -50,13 +50,13 @@ export function ProjectCaseStudy({
         showWishForm={false}
       >
         <p className="max-w-2xl text-lead text-ink-700">{study.heroBody}</p>
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center gap-4">
           <span className="font-display text-lg font-semibold text-ink-900">{study.name}</span>
           {study.tagline && (
             <span className="font-display text-base text-genie-700">&ldquo;{study.tagline}&rdquo;</span>
           )}
         </div>
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2">
           {study.tags.map((tag) => (
             <span
               key={tag}
@@ -80,7 +80,7 @@ export function ProjectCaseStudy({
             tone="light"
           />
           <Reveal variant="up">
-            <dl className="grid gap-8 sm:grid-cols-2">
+            <dl className="grid grid-cols-1 gap-8 sm:grid-cols-2">
               <SnapshotItem label="Clinic type" value={study.snapshot.clinicType} />
               <SnapshotItem label="Project focus" value={study.snapshot.projectFocus} />
               <SnapshotItem label="Main challenge" value={study.snapshot.mainChallenge} />
@@ -101,10 +101,10 @@ export function ProjectCaseStudy({
               "The starting point was familiar: patients could find the clinic online, but the path from discovery to enquiry needed clearer structure."
             }
           />
-          <RevealGroup className="grid gap-5 md:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {study.before.map((item) => (
               <RevealItem key={item.title} className="h-full">
-                <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-7">
+                <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-6">
                   <h3 className="font-display text-h4 text-onDark">{item.title}</h3>
                   <p className="text-base text-onDark-muted">{item.body}</p>
                 </GlassCard>
@@ -126,10 +126,10 @@ export function ProjectCaseStudy({
           <Reveal variant="up">
             <p className="max-w-3xl text-lead text-ink-700">{study.diagnosisBody}</p>
           </Reveal>
-          <RevealGroup className="grid gap-5 sm:grid-cols-2">
+          <RevealGroup className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             {study.diagnosisLenses.map((lens) => (
               <RevealItem key={lens.title} className="h-full">
-                <GlassCard tone="light" radius="xl" hover className="flex h-full flex-col gap-4 p-7">
+                <GlassCard tone="light" radius="xl" hover className="flex h-full flex-col gap-4 p-6">
                   <h3 className="font-display text-h4 text-ink-900">{lens.title}</h3>
                   <p className="text-base text-ink-700">{lens.body}</p>
                 </GlassCard>
@@ -155,11 +155,11 @@ export function ProjectCaseStudy({
             tone="dark"
             className="lg:grid-cols-3"
           />
-          <RevealGroup className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {study.workedOn.map((item, i) => (
               <RevealItem key={item.title} className="h-full">
-                <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-7">
-                  <div className="flex items-center gap-3">
+                <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-6">
+                  <div className="flex items-center gap-4">
                     <span
                       aria-hidden="true"
                       className="grid h-9 w-9 shrink-0 place-items-center rounded-full font-mono text-sm font-semibold text-night-900"
@@ -191,15 +191,15 @@ export function ProjectCaseStudy({
               <p className="max-w-3xl text-lead text-ink-700">{study.strategyBody}</p>
             </Reveal>
           ) : null}
-          <RevealGroup className="grid gap-5 md:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {study.strategyShifts.map((shift) => (
               <RevealItem key={shift.before} className="h-full">
-                <GlassCard tone="light" radius="xl" className="flex h-full flex-col gap-5 p-7">
+                <GlassCard tone="light" radius="xl" className="flex h-full flex-col gap-6 p-6">
                   <div className="flex flex-col gap-2">
                     <Kicker>Before</Kicker>
                     <p className="text-base text-ink-700">{shift.before}</p>
                   </div>
-                  <div className="flex flex-col gap-2 border-t border-[#E6EEF1] pt-5">
+                  <div className="flex flex-col gap-2 border-t border-[#E6EEF1] pt-6">
                     <Kicker>After</Kicker>
                     <p className="text-base font-medium text-ink-900">{shift.after}</p>
                   </div>
@@ -225,9 +225,9 @@ export function ProjectCaseStudy({
           <Reveal variant="up">
             <div className="flex flex-col gap-4">
               <h3 className="font-display text-h4 text-onDark">Patient journey flow</h3>
-              <ol className="flex flex-wrap items-center gap-3" aria-label="Patient journey stages">
+              <ol className="flex flex-wrap items-center gap-4" aria-label="Patient journey stages">
                 {study.journey.flow.map((step, i) => (
-                  <li key={step} className="flex items-center gap-3">
+                  <li key={step} className="flex items-center gap-4">
                     <span className="inline-flex items-center rounded-pill border border-[#E6EEF1] bg-white px-4 py-2 text-sm font-medium text-ink-900 shadow-card">
                       {step}
                     </span>
@@ -242,9 +242,9 @@ export function ProjectCaseStudy({
             </div>
           </Reveal>
 
-          <RevealGroup className="grid gap-5 lg:grid-cols-2">
+          <RevealGroup className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             <RevealItem className="h-full">
-              <GlassCard tone="dark" radius="xl" className="flex h-full flex-col gap-5 p-7">
+              <GlassCard tone="dark" radius="xl" className="flex h-full flex-col gap-6 p-6">
                 <h3 className="font-display text-h4 text-onDark">Before / after website map</h3>
                 <div className="flex flex-col gap-4">
                   <div className="flex flex-col gap-2">
@@ -273,9 +273,9 @@ export function ProjectCaseStudy({
               </GlassCard>
             </RevealItem>
             <RevealItem className="h-full">
-              <GlassCard tone="dark" radius="xl" className="flex h-full flex-col gap-5 p-7">
+              <GlassCard tone="dark" radius="xl" className="flex h-full flex-col gap-6 p-6">
                 <h3 className="font-display text-h4 text-onDark">Growth system</h3>
-                <ul className="flex flex-wrap gap-2.5" aria-label="Growth system components">
+                <ul className="flex flex-wrap gap-2" aria-label="Growth system components">
                   {study.journey.growthSystem.map((item) => (
                     <li
                       key={item}
@@ -303,13 +303,13 @@ export function ProjectCaseStudy({
               "Practical assets and systems designed to support clearer discovery, stronger trust, and better enquiry flow."
             }
           />
-          <RevealGroup className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {study.deliverables.map((item) => (
               <RevealItem key={item} className="h-full">
-                <GlassCard tone="light" radius="xl" className="flex h-full items-start gap-3 p-6">
+                <GlassCard tone="light" radius="xl" className="flex h-full items-start gap-4 p-6">
                   <span
                     aria-hidden="true"
-                    className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full"
+                    className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full"
                     style={{ background: study.accent }}
                   />
                   <p className="text-base font-medium text-ink-900">{item}</p>
@@ -336,8 +336,8 @@ export function ProjectCaseStudy({
           <RevealGroup
             className={
               study.changes.length === 4
-                ? "grid gap-5 sm:grid-cols-2"
-                : "grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
+                ? "grid gap-6 sm:grid-cols-2"
+                : "grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
             }
           >
             {study.changes.map((change) => (
@@ -357,7 +357,7 @@ export function ProjectCaseStudy({
                     {change.title}
                   </span>
                   {change.body ? (
-                    <p className="relative mt-3 text-body leading-relaxed text-ink-700">
+                    <p className="relative mt-4 text-body leading-relaxed text-ink-700">
                       {change.body}
                     </p>
                   ) : null}
@@ -381,7 +381,7 @@ export function ProjectCaseStudy({
                 See all works →
               </MagneticButton>
             </div>
-            <RevealGroup className="grid gap-5 md:grid-cols-3">
+            <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-3">
               {others.map((o) => (
                 <RevealItem key={o.slug} className="h-full">
                   <Link
@@ -389,7 +389,7 @@ export function ProjectCaseStudy({
                     className="group block h-full"
                     aria-label={`Read the ${o.name} project page`}
                   >
-                    <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-7">
+                    <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-6">
                       <span
                         aria-hidden="true"
                         className="h-1 w-10 rounded-full"
@@ -398,7 +398,7 @@ export function ProjectCaseStudy({
                       <Kicker>{o.specialty}</Kicker>
                       <h3 className="font-display text-h3 text-onDark">{o.name}</h3>
                       <p className="text-sm text-onDark-muted">{o.line}</p>
-                      <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-genie-300 transition-colors group-hover:text-white">
+                      <span className="mt-auto inline-flex items-center gap-2 text-sm font-semibold text-genie-300 transition-colors group-hover:text-white">
                         View project
                         <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">
                           →
@@ -424,10 +424,10 @@ export function ProjectCaseStudy({
               "The work was designed to help patients understand the clinic while protecting the doctor's reputation and staying within healthcare advertising rules."
             }
           />
-          <RevealGroup className="grid gap-5 sm:grid-cols-2">
+          <RevealGroup className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             {study.compliancePoints.map((point) => (
               <RevealItem key={point.title} className="h-full">
-                <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-7">
+                <GlassCard tone="dark" radius="xl" hover className="flex h-full flex-col gap-4 p-6">
                   <h3 className="font-display text-h4 text-onDark">{point.title}</h3>
                   <p className="text-base text-onDark-muted">{point.body}</p>
                 </GlassCard>

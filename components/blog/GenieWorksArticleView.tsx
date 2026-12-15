@@ -26,14 +26,14 @@ export function GenieWorksArticleView({ article, previewToken }: { article: Geni
             </time>
           ) : null}
 
-          <h1 className="mt-3 font-display text-h1 text-balance text-ink-900">{article.title}</h1>
+          <h1 className="mt-4 font-display text-h1 text-balance text-ink-900">{article.title}</h1>
 
           {article.excerpt ? (
-            <p className="mt-5 max-w-prose text-lead text-pretty text-ink-500">{article.excerpt}</p>
+            <p className="mt-6 max-w-prose text-lead text-pretty text-ink-500">{article.excerpt}</p>
           ) : null}
         </header>
 
-        <div className="mt-10 grid gap-10 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-x-12 lg:gap-y-12">
+        <div className="mt-10 grid grid-cols-1 gap-10 lg:mt-12 lg:grid-cols-12 lg:items-start lg:gap-x-12 lg:gap-y-12">
           {cover ? (
             <figure className="overflow-hidden rounded-2xl bg-cg-mist lg:col-span-8 lg:col-start-1 lg:row-start-1 xl:col-span-9">
               {previewToken ? (

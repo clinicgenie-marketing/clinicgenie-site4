@@ -74,7 +74,7 @@ export function GenieTipsHero({
             ))}
           </motion.h1>
 
-          <motion.p className={cn(styles.body, "text-lead text-pretty")} {...enter(0.26)}>
+          <motion.p className={cn(styles.body, "desc-p1 text-lead text-pretty")} {...enter(0.26)}>
             {subtitle}
           </motion.p>
         </div>

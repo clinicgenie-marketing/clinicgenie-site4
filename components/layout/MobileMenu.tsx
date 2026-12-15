@@ -119,7 +119,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
           exit={reduceMotion ? { opacity: 0 } : { clipPath: "circle(0% at 90% 5%)" }}
           transition={{ duration: reduceMotion ? 0.01 : 0.5, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="relative flex items-center justify-between px-[var(--page-pad)] pb-2.5 pt-[calc(0.625rem+env(safe-area-inset-top,0px))]">
+          <div className="relative flex items-center justify-between px-[var(--page-pad)] pb-2 pt-[calc(0.5rem+env(safe-area-inset-top,0px))]">
             <Logo tone="dark" onClick={onClose} current={pathname === "/"} />
             <button
               ref={closeBtnRef}
@@ -153,7 +153,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                 >
                   {children && children.length > 0 ? (
                     <>
-                      <div className="flex items-center justify-between gap-3">
+                      <div className="flex items-center justify-between gap-4">
                         <Link
                           href={item.href}
                           onClick={onClose}
@@ -198,10 +198,10 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                             transition={{ duration: 0.35, ease: "easeOut" }}
                             className="overflow-hidden pl-1"
                           >
-                            <p className="pb-3 pt-1 text-xs font-semibold uppercase tracking-[0.14em] text-genie-300">
+                            <p className="pb-4 pt-1 text-xs font-semibold uppercase tracking-[0.14em] text-genie-300">
                               Services
                             </p>
-                            <div className="flex flex-col gap-5">
+                            <div className="flex flex-col gap-6">
                               {SERVICES_GROUPS.map((group) => (
                                 <div key={group.id}>
                                   <p className="pb-1 text-xs font-semibold uppercase tracking-[0.14em] text-onDark-muted/70">
@@ -214,7 +214,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                                           href={child.href}
                                           onClick={onClose}
                                           aria-current={isActive(child.href) ? "page" : undefined}
-                                          className="flex min-h-11 items-center py-2.5 text-lg font-medium text-onDark-muted transition-colors hover:text-genie-300"
+                                          className="flex min-h-11 items-center py-2 text-lg font-medium text-onDark-muted transition-colors hover:text-genie-300"
                                         >
                                           {child.title}
                                         </Link>
@@ -228,7 +228,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                               href={SERVICES_PILLARS_INDEX.href}
                               onClick={onClose}
                               aria-current={pathname === SERVICES_PILLARS_INDEX.href ? "page" : undefined}
-                              className="mt-4 inline-flex min-h-11 items-center gap-1.5 py-2 text-base font-medium text-genie-300 transition-colors hover:text-genie-200"
+                              className="mt-4 inline-flex min-h-11 items-center gap-2 py-2 text-base font-medium text-genie-300 transition-colors hover:text-genie-200"
                             >
                               {SERVICES_PILLARS_INDEX.label}
                               <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" strokeWidth={1.75} />

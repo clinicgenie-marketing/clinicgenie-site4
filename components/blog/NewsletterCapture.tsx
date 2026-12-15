@@ -71,7 +71,7 @@ export function NewsletterCapture() {
               align="center"
               as="h2"
             />
-            <p className="mt-5 text-lead text-onDark-muted">
+            <p className="mt-6 text-lead text-onDark-muted">
               Join clinic owners getting practical growth and compliance tips, no spam. Unsubscribe anytime.
             </p>
 
@@ -84,7 +84,7 @@ export function NewsletterCapture() {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: -8 }}
                     transition={{ duration: 0.5, ease: ease.glide }}
-                    className="flex flex-col items-center gap-3"
+                    className="flex flex-col items-center gap-4"
                     role="status"
                     aria-live="polite"
                   >
@@ -112,7 +112,7 @@ export function NewsletterCapture() {
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.4, ease: ease.glide }}
                     onSubmit={handleSubmit}
-                    className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center"
+                    className="flex flex-col items-stretch gap-4 sm:flex-row sm:items-center"
                   >
                     <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
                       <label htmlFor="newsletter-website">Website</label>
@@ -129,7 +129,7 @@ export function NewsletterCapture() {
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@yourclinic.com"
                       autoComplete="email"
-                      className="w-full flex-1 rounded-pill border border-white/15 bg-white/[0.06] px-5 py-3.5 text-onDark placeholder:text-onDark-faint transition-[border-color,box-shadow] duration-ui ease-out-soft focus:border-genie-400/60 focus:outline-none focus:ring-2 focus:ring-genie-400/30"
+                      className="w-full flex-1 rounded-pill border border-white/15 bg-white/[0.06] px-6 py-4 text-onDark placeholder:text-onDark-faint transition-[border-color,box-shadow] duration-ui ease-out-soft focus:border-genie-400/60 focus:outline-none focus:ring-2 focus:ring-genie-400/30"
                     />
                     <MagneticButton
                       type="submit"
@@ -144,7 +144,7 @@ export function NewsletterCapture() {
                 )}
               </AnimatePresence>
               {error && !sent ? (
-                <p role="alert" className="mt-3 text-sm text-feedback-error">
+                <p role="alert" className="mt-4 text-sm text-feedback-error">
                   {error}
                 </p>
               ) : null}

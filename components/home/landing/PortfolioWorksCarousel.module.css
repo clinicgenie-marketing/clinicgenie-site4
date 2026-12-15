@@ -29,7 +29,7 @@
   display: flex;
   align-items: center;
   gap: 0;
-  padding: 1.25rem 0 1.75rem;
+  padding: 1.5rem 0 1.5rem;
   cursor: grab;
   user-select: none;
   -webkit-user-select: none;
@@ -50,7 +50,7 @@
   transform-style: preserve-3d;
   backface-visibility: hidden;
   will-change: transform;
-  margin-right: var(--carousel-gap, -1.75rem);
+  margin-right: var(--carousel-gap, -1.5rem);
 }
 
 .card {
@@ -109,7 +109,7 @@
 .cardOverlay {
   position: absolute;
   inset: auto 0 0;
-  padding: 1.85rem 1.15rem 1.1rem;
+  padding: 2rem 1rem 1rem;
   background: linear-gradient(
     to top,
     rgba(6, 45, 54, 0.52) 0%,
@@ -124,10 +124,8 @@
   font-size: var(--text-h6);
   font-weight: 700;
   line-height: 1.25;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
+  /* No line clamp: the overlay is bottom-anchored and grows upward, so long
+     clinic names (or user text-spacing overrides) never lose words. */
 }
 
 @media (max-width: 1023px) {
@@ -137,7 +135,7 @@
 }
 
 .cardCategory {
-  margin-top: 0.3rem;
+  margin-top: 0.25rem;
   font-size: 0.6875rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -148,8 +146,8 @@
 .cardView {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  margin-top: 0.65rem;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
   font-family: var(--font-outfit), Outfit, ui-sans-serif, system-ui, sans-serif;
   font-size: 0.8125rem;
   font-weight: 600;
@@ -293,7 +291,7 @@
   flex-direction: column;
   align-items: center;
   gap: 2rem;
-  padding-top: 1.625rem;
+  padding-top: 1.5rem;
 }
 
 .ctaBlock {
@@ -310,7 +308,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.75rem;
+  gap: 1rem;
 }
 
 .navCluster {
@@ -319,7 +317,7 @@
   justify-content: space-between;
   width: 5.875rem;
   height: 2.75rem;
-  padding: 0.125rem;
+  padding: 0.25rem;
   border-radius: 9999px;
   border: 1px solid rgba(6, 45, 54, 0.1);
   background: rgba(255, 255, 255, 0.9);
@@ -374,7 +372,7 @@
 .progress {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.5rem;
   margin: 0;
   font-family: var(--font-instrument-sans), "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   font-size: 0.6875rem;
@@ -411,12 +409,13 @@
   flex-direction: column;
   align-items: center;
   gap: 0;
-  padding: 0 1.5rem 3.25rem;
+  width: 100%;
+  padding: 0 var(--page-pad) 3rem;
   text-align: center;
 }
 
 .introKicker {
-  margin-bottom: 0.875rem;
+  margin-bottom: 1rem;
   font-size: 0.8125rem;
 }
 
@@ -495,7 +494,7 @@
 .scrollSlide {
   flex: 0 0 var(--carousel-card-width, 20rem);
   scroll-snap-align: center;
-  margin-right: var(--carousel-gap, -1.75rem);
+  margin-right: var(--carousel-gap, -1.5rem);
 }
 
 @media (max-width: 1023px) {
@@ -549,12 +548,12 @@
   }
 
   .controlsBlock {
-    gap: 1.75rem;
+    gap: 1.5rem;
     padding-top: 1.5rem;
   }
 
   .intro {
-    padding-inline: clamp(1rem, 4vw, 1.5rem);
+    padding-inline: var(--page-pad);
     padding-bottom: 2.5rem;
   }
 
@@ -577,7 +576,7 @@
   }
 
   .intro {
-    padding-bottom: 2.75rem;
+    padding-bottom: 3rem;
   }
 }
 
@@ -776,10 +775,18 @@
   }
 
   .bandShowcase .intro {
-    gap: 0.75rem;
+    gap: 1rem;
     max-width: 22rem;
     margin-inline: auto;
     padding: 0 var(--page-pad) 0;
+  }
+
+  /* Phones: the intro spans the full gutter-to-gutter width so its Desc P1
+     body resolves 75% against the section's inner content width. */
+  @media (max-width: 639px) {
+    .bandShowcase .intro {
+      max-width: none;
+    }
   }
 
   .bandShowcase .introKicker,
@@ -815,7 +822,7 @@
   }
 
   .bandShowcase .track {
-    padding: 0.75rem 0 1rem;
+    padding: 1rem 0 1rem;
     transform-style: flat;
   }
 
@@ -824,7 +831,7 @@
   }
 
   .bandShowcase .cardOverlay {
-    padding: 1.1rem 0.95rem 0.95rem;
+    padding: 1rem 1rem 1rem;
     background: linear-gradient(
       to top,
       rgba(6, 45, 54, 0.82) 0%,
@@ -852,7 +859,7 @@
 
   .bandShowcase .controlsBlock {
     gap: 1.5rem;
-    padding-top: 1.25rem;
+    padding-top: 1.5rem;
   }
 
   .bandShowcase .ctaBlock {

@@ -75,14 +75,14 @@ export function CaseStudyHero({
 
       <Container className="relative z-20 w-full">
         <div className="flex w-full max-w-content flex-col items-stretch text-left">
-          <div className="relative z-20 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+          <div className="relative z-20 flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
             <BackLink href={backLink.href} label={backLink.label} />
             {caseLabel ? (
               <p className="font-sans text-kicker uppercase text-genie-700">{caseLabel}</p>
             ) : null}
           </div>
 
-          <div className="mt-12 flex flex-col gap-0.5 sm:mt-14">
+          <div className="mt-12 flex flex-col gap-1 sm:mt-14">
             {specialtyLines.map((line) => (
               <p key={line} className="font-sans text-kicker uppercase text-genie-700">
                 {line}
@@ -91,9 +91,9 @@ export function CaseStudyHero({
           </div>
 
           <div className="mt-8 flex flex-col gap-6 sm:mt-10 lg:flex-row lg:items-start lg:gap-12">
-            <div className="flex shrink-0 flex-col gap-3">
+            <div className="flex shrink-0 flex-col gap-4">
               {logo ? (
-                <div className="relative h-12 w-48 sm:h-14 lg:w-56">
+                <div className="relative h-12 w-48 max-w-full sm:h-14 lg:w-56">
                   <Image
                     src={logo}
                     alt={logoAlt ?? study.name}
@@ -114,9 +114,9 @@ export function CaseStudyHero({
           </div>
 
           {projectScope.length > 0 || projectArchitecture.length > 0 ? (
-            <div className="mt-12 grid gap-10 border-t border-hairline-light pt-8 sm:mt-14 lg:grid-cols-2 lg:gap-16">
+            <div className="mt-12 grid grid-cols-1 gap-10 border-t border-hairline-light pt-8 sm:mt-14 lg:grid-cols-2 lg:gap-16">
               {projectScope.length > 0 ? (
-                <div className="flex flex-col gap-3">
+                <div className="flex flex-col gap-4">
                   <p className="font-sans text-kicker uppercase text-genie-700">Project Scope</p>
                   <div className="flex flex-col gap-1">
                     {projectScope.map((line) => (
@@ -129,7 +129,7 @@ export function CaseStudyHero({
               ) : null}
 
               {projectArchitecture.length > 0 ? (
-                <div className="flex flex-col gap-3">
+                <div className="flex flex-col gap-4">
                   <p className="font-sans text-kicker uppercase text-genie-700">Project Architecture</p>
                   <dl
                     className={cn(

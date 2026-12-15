@@ -34,7 +34,7 @@ export function PillarSpecialtySection({
     <LandingSection
       tone="white"
       className={cn(
-        "pt-24 pb-24",
+        "py-12 sm:py-16 lg:py-24",
         specialistSectionStyles.sectionShell,
         variant === "chips" && "overflow-hidden rounded-2xl lg:rounded-[44px]"
       )}

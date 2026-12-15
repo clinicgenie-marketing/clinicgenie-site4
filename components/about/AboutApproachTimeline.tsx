@@ -43,7 +43,7 @@ export function AboutApproachTimeline() {
       </Reveal>
 
       <motion.ul
-        className="flex w-full flex-wrap justify-center gap-5"
+        className="flex w-full flex-wrap justify-center gap-6"
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-10% 0px" }}

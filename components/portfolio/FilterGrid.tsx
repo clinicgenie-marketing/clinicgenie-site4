@@ -29,7 +29,7 @@ export function FilterGrid() {
 
   return (
     <div className="flex flex-col gap-10">
-      <div className="flex flex-wrap gap-2.5" role="group" aria-label="Filter works by service">
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Filter works by service">
         {WORK_FILTERS.map((filter) => {
           const isActive = filter === active;
           return (
@@ -57,7 +57,7 @@ export function FilterGrid() {
         })}
       </div>
 
-      <motion.div layout className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <motion.div layout className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         <AnimatePresence mode="popLayout">
           {visible.map((study) => (
             <motion.div

@@ -31,7 +31,7 @@ export function AboutExpertsIntro() {
 
   return (
     <motion.div
-      className="flex max-w-sm flex-col items-start gap-4 text-left lg:mx-auto lg:max-w-none lg:items-center lg:text-center"
+      className="flex w-full flex-col items-start text-left sm:max-w-sm lg:mx-auto lg:max-w-none lg:items-center lg:text-center"
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, margin: "-10% 0px" }}
@@ -52,16 +52,16 @@ export function AboutExpertsIntro() {
           The experts behind the work
         </LandingKicker>
       </motion.div>
-      <motion.div variants={reduced ? itemReduced : item}>
+      <motion.div variants={reduced ? itemReduced : item} className="mt-2">
         <LandingHeading highlight="specialists" light>
           The specialists behind every clinic wish.
         </LandingHeading>
       </motion.div>
-      <motion.div variants={reduced ? itemReduced : item}>
+      <motion.div variants={reduced ? itemReduced : item} className="mt-4">
         <LandingBody
           light
           center={false}
-          className="max-lg:max-w-xs lg:mx-auto lg:text-center"
+          className="sm:max-lg:max-w-xs lg:mx-auto lg:text-center"
         >
           Each focused on one part of responsible clinic marketing, working as one
           growth engine.

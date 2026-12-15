@@ -33,7 +33,7 @@ export function AlliesCards() {
 
   return (
     <motion.div
-      className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
+      className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, margin: "-10% 0px" }}
@@ -52,7 +52,7 @@ export function AlliesCards() {
             <motion.span aria-hidden="true" className={styles.shine} variants={shineVariants} />
           )}
 
-          <div className="relative z-[2] flex h-16 items-center px-5 pt-5 sm:px-8 sm:pt-8">
+          <div className="relative z-[2] flex h-16 items-center px-6 pt-6 sm:px-8 sm:pt-8">
             <Image
               src={ally.image}
               alt={ally.name}
@@ -65,7 +65,7 @@ export function AlliesCards() {
               sizes="180px"
             />
           </div>
-          <div className="relative z-[2] flex flex-1 flex-col gap-2 px-5 py-5 sm:px-8 sm:py-6">
+          <div className="relative z-[2] flex flex-1 flex-col gap-2 px-6 py-6 sm:px-8 sm:py-6">
             <h3 className="font-display text-[20px] font-semibold text-onDark lg:text-base">
               {ally.name}
             </h3>

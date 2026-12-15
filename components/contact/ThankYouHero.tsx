@@ -21,11 +21,11 @@ export function ThankYouHero() {
             >
               Your wish is on its way to the <span className="genie-text">genie</span>.
             </h1>
-            <p className="max-w-xl text-pretty text-body leading-relaxed text-[#C9E4EA]">
+            <p className="desc-p1 max-w-xl text-pretty text-body leading-relaxed text-[#C9E4EA]">
               Thank you for reaching out. We have your enquiry, and we will look at it with your
               clinic, your goals, and your growth in mind.
             </p>
-            <div className="mt-2 flex flex-col flex-wrap items-center justify-center gap-3 sm:flex-row sm:gap-4">
+            <div className="mt-2 flex flex-col flex-wrap items-center justify-center gap-4 sm:flex-row sm:gap-4">
               <MagneticButton href="/" size="md">
                 Return to Homepage
               </MagneticButton>

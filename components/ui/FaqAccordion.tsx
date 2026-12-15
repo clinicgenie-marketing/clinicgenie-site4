@@ -47,7 +47,7 @@ export function FaqAccordion({
   const reduceMotion = useReducedMotion();
 
   return (
-    <div className={cn("grid gap-4 sm:gap-5 md:grid-cols-2", className)}>
+    <div className={cn("grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2", className)}>
       {items.map((item, i) => {
         const isOpen = open === i;
         const panelId = `${prefix}-panel-${i}`;
@@ -70,7 +70,7 @@ export function FaqAccordion({
               }}
               aria-expanded={isOpen}
               aria-controls={panelId}
-              className="group flex w-full items-start gap-4 px-5 py-5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-100 focus-visible:ring-inset sm:px-6 sm:py-6"
+              className="group flex w-full items-start gap-4 px-6 py-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-100 focus-visible:ring-inset sm:px-6 sm:py-6"
             >
               <span className="min-w-0 flex-1 font-display text-[1.25rem] font-semibold leading-snug text-ink-900">
                 {item.q}
@@ -88,13 +88,13 @@ export function FaqAccordion({
               transition={{ duration: reduceMotion ? 0 : 0.3, ease: [0.22, 1, 0.36, 1] }}
               className="overflow-hidden"
             >
-              <div className="flex flex-col gap-3 px-5 pb-5 pt-0 sm:px-6 sm:pb-6">
+              <div className="flex flex-col gap-4 px-6 pb-6 pt-0 sm:px-6 sm:pb-6">
                 <p className="text-sm leading-relaxed text-ink-700 sm:text-base">{item.a}</p>
                 {item.link ? (
                   <Link
                     href={item.link.href}
                     tabIndex={isOpen ? undefined : -1}
-                    className="inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-genie-700 transition-colors hover:text-genie-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-100 focus-visible:ring-offset-2"
+                    className="inline-flex w-fit items-center gap-2 text-sm font-semibold text-genie-700 transition-colors hover:text-genie-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-100 focus-visible:ring-offset-2"
                   >
                     {item.link.label}
                     <span aria-hidden="true">→</span>

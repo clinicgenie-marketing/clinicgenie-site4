@@ -74,10 +74,10 @@ export function InsightPreviewCard({
           )}
         </div>
 
-        <div className="flex flex-1 flex-col items-start gap-5 p-6">
-          <div className="flex w-full items-start justify-between gap-3">
+        <div className="flex flex-1 flex-col items-start gap-6 p-6">
+          <div className="flex w-full items-start justify-between gap-4">
             {category ? (
-              <span className="rounded-pill bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-onDark-muted">
+              <span className="rounded-pill bg-white/10 px-4 py-1 text-xs font-semibold uppercase tracking-wide text-onDark-muted">
                 {category}
               </span>
             ) : (

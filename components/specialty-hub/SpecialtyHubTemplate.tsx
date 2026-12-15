@@ -22,7 +22,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
     <>
       <section
         data-nav-theme="light"
-        className="relative flex min-h-[64vh] items-center overflow-hidden bg-white pb-16 pt-[calc(3.25rem+env(safe-area-inset-top,0px))] text-ink-900 lg:pb-24 lg:pt-36"
+        className="relative flex min-h-[64vh] items-center overflow-hidden bg-white pb-16 pt-[calc(3rem+env(safe-area-inset-top,0px))] text-ink-900 lg:pb-24 lg:pt-36"
       >
         {hub.heroImage ? (
           <ParallaxBackground
@@ -47,7 +47,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
             <BackLink
               href="/clinic-specialties"
               label="Clinic Specialties"
-              className="mb-5"
+              className="mb-6"
             />
 
             <h1 className="font-display text-h1 text-balance text-ink-900">
@@ -62,15 +62,15 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
               )}
             </h1>
 
-            <p className="mt-2 font-display text-body font-normal text-ink-700 sm:mt-2.5 lg:text-h4">
+            <p className="mt-2 font-display text-body font-normal text-ink-700 sm:mt-2 lg:text-h4">
               {hub.heroLabel ?? hub.name}
             </p>
 
-            <div className="mt-4 flex w-full max-w-[90%] flex-col gap-3 sm:mt-5">
+            <div className="desc-p1 mt-4 flex w-full max-w-[90%] flex-col gap-4 sm:mt-6">
               <p className="text-body text-pretty text-ink-700">{hub.heroBody}</p>
             </div>
 
-            <div className="mt-7 flex w-full flex-col flex-wrap items-stretch gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
+            <div className="mt-6 flex w-full flex-col flex-wrap items-stretch gap-4 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
               <MagneticButton href={hub.heroCta.href} size="md" withMiniOrb>
                 {hub.heroCta.label}
               </MagneticButton>
@@ -98,7 +98,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
             subtitle={hub.patientDiff.subtitle}
             align="center"
           />
-          <RevealGroup className="grid gap-5 md:grid-cols-3">
+          <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {hub.patientDiff.cards.map((card) => (
               <RevealItem key={card.title} className="h-full">
                 <FeatureInfoCard
@@ -115,7 +115,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
       {/* 3 — Diagnosis / search compare */}
       <Section tone="dark">
         <Container>
-          <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
             <Reveal className="lg:col-span-5">
               <header className="flex max-w-md flex-col items-start gap-4 text-left">
                 <SectionHeading
@@ -130,10 +130,10 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
               </header>
             </Reveal>
 
-            <RevealGroup className="flex flex-col gap-5 lg:col-span-7">
+            <RevealGroup className="flex flex-col gap-6 lg:col-span-7">
               {hub.searchCompare.cards.map((card) => (
                 <RevealItem key={card.title}>
-                  <GlassCard tone="dark" radius="xl" className="flex flex-col gap-3 p-7">
+                  <GlassCard tone="dark" radius="xl" className="flex flex-col gap-4 p-6">
                     <h3 className="font-display text-h4 text-onDark">{card.title}</h3>
                     <p className="text-base text-onDark-muted">{card.body}</p>
                   </GlassCard>
@@ -147,7 +147,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
       {/* 4 — Featured transformation */}
       <Section id="granted-wish" tone="light">
         <Container className="flex flex-col gap-12">
-          <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
+          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-14">
             <Reveal variant="up">
               <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-white shadow-card">
                 <Image
@@ -175,7 +175,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
                 </div>
               </Reveal>
               <Reveal variant="up" delay={0.1}>
-                <div className="flex flex-col gap-3">
+                <div className="flex flex-col gap-4">
                   <h3 className="font-display text-h4 text-ink-900">
                     {hub.transformation.anchor.title}
                   </h3>
@@ -191,7 +191,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
             <div className="flex justify-center">
               <Kicker tone="light">{hub.transformation.engineKicker}</Kicker>
             </div>
-            <RevealGroup className="grid gap-5 md:grid-cols-2">
+            <RevealGroup className="grid grid-cols-1 gap-6 md:grid-cols-2">
               {hub.transformation.engine.map((item) => (
                 <RevealItem key={item.title} className="h-full">
                   <FeatureInfoCard title={item.title} body={item.body} className="h-full" />
@@ -205,9 +205,9 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
             </Reveal>
           </div>
 
-          <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
             <Reveal className="lg:col-span-5">
-              <div className="flex max-w-md flex-col items-start gap-5 text-left">
+              <div className="flex max-w-md flex-col items-start gap-6 text-left">
                 <SectionHeading
                   kicker={hub.transformation.metricsKicker}
                   title={hub.transformation.metricsTitle}
@@ -226,7 +226,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
               </div>
             </Reveal>
 
-            <RevealGroup className="flex flex-col gap-5 lg:col-span-7">
+            <RevealGroup className="flex flex-col gap-6 lg:col-span-7">
               {hub.transformation.metrics.map((metric) => (
                 <RevealItem key={metric.title}>
                   <FeatureInfoCard
@@ -251,12 +251,12 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
             subtitle={hub.routings.intro}
             align="center"
           />
-          <RevealGroup className="flex flex-wrap justify-center gap-3">
+          <RevealGroup className="flex flex-wrap justify-center gap-4">
             {hub.routings.links.map((link) => (
               <RevealItem key={link.href}>
                 <Link
                   href={link.href}
-                  className="inline-flex items-center gap-2 rounded-pill border border-[#E6EEF1] bg-white px-5 py-2.5 text-sm font-medium text-ink-900 shadow-card transition-colors hover:border-genie-400/50 hover:text-genie-900"
+                  className="inline-flex items-center gap-2 rounded-pill border border-[#E6EEF1] bg-white px-6 py-2 text-sm font-medium text-ink-900 shadow-card transition-colors hover:border-genie-400/50 hover:text-genie-900"
                 >
                   {link.label}
                   <span aria-hidden="true">→</span>
@@ -285,7 +285,7 @@ export function SpecialtyHubTemplate({ hub }: { hub: SpecialtyHubDetail }) {
             subtitle={hub.compliance.intro}
             align="center"
           />
-          <RevealGroup className="grid gap-5 sm:grid-cols-2">
+          <RevealGroup className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             {hub.compliance.points.map((point) => (
               <RevealItem key={point.title} className="h-full">
                 <FeatureInfoCard title={point.title} body={point.body} className="h-full" />

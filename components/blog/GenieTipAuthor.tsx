@@ -10,10 +10,10 @@ export function GenieTipAuthor({
   className,
   size = "sm",
 }: GenieTipAuthorProps) {
-  const avatarClass = size === "md" ? "size-11 p-1.5" : "size-9 p-1";
+  const avatarClass = size === "md" ? "size-11 p-2" : "size-9 p-1";
 
   return (
-    <div className={cn("flex items-center gap-3", className)}>
+    <div className={cn("flex items-center gap-4", className)}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/brand/brandmark.svg"

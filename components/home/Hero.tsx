@@ -40,7 +40,7 @@ export function Hero() {
       aria-labelledby="hero-title"
       className={cn(
         styles.heroSection,
-        "relative flex h-svh max-h-svh min-h-0 flex-col overflow-hidden pt-[calc(3.25rem+env(safe-area-inset-top,0px))] pb-3 lg:pt-[calc(5.25rem+env(safe-area-inset-top,0px))] lg:pb-12"
+        "relative flex h-svh max-h-svh min-h-0 flex-col overflow-hidden pt-[calc(3rem+env(safe-area-inset-top,0px))] pb-4 lg:pt-[calc(5.5rem+env(safe-area-inset-top,0px))] lg:pb-12"
       )}
     >
       <div className={styles.heroBackground} data-hero-bg="true" aria-hidden="true" />
@@ -75,7 +75,7 @@ export function Hero() {
               </motion.h1>
 
               <motion.p
-                className={cn(styles.body, "text-body text-pretty text-ink-700")}
+                className={cn(styles.body, "desc-p1 text-body text-pretty text-ink-700")}
                 initial={reduceMotion ? false : { opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, ease: ease.glide, delay: 0.12 }}
