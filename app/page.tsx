@@ -24,6 +24,7 @@ import {
 import { PageFinale } from "@/components/ui/PageFinale";
 import { ClinicGenieGap } from "@/components/home/landing/ClinicGenieGap";
 import { WishStack } from "@/components/home/landing/WishStack";
+import { GameTeaser } from "@/components/home/landing/GameTeaser";
 import { MagicProcess } from "@/components/home/landing/MagicProcess";
 import { PortfolioWorksCarousel } from "@/components/home/landing/PortfolioWorksCarousel";
 import { AlliesCards, AlliesTagline } from "@/components/home/landing/AlliesCards";
@@ -122,6 +123,11 @@ export default async function HomePage() {
             </MagneticButton>
           </div>
         </Reveal>
+      </LandingSection>
+
+      {/* 3b — Clinic Genie: The Game teaser */}
+      <LandingSection id="the-game" tone="white" className="pb-20 pt-0 sm:pb-24 lg:pb-32">
+        <GameTeaser />
       </LandingSection>
 
       {/* 4 — Meet your Clinic Genie: capabilities-style rows */}
