@@ -3,14 +3,14 @@ import { SITE } from "@/lib/data/nav";
 
 const TITLE_SUFFIX = " | Clinic Genie";
 
-/** File-based OG/Twitter image route (see app/opengraph-image.tsx). */
-export const DEFAULT_OG_IMAGE_PATH = "/opengraph-image";
+/** Default link-preview (Open Graph / Twitter) image: a 1200 × 630 shot of the homepage hero. */
+export const DEFAULT_OG_IMAGE_PATH = "/og-image.png";
 
 export const DEFAULT_OG_IMAGE = {
   url: DEFAULT_OG_IMAGE_PATH,
   width: 1200,
   height: 630,
-  alt: "Clinic Genie. Strategies for specialist clinic growth in Singapore.",
+  alt: "Clinic Genie homepage: Clinic Genie helps the right patients find your clinic.",
 } as const;
 
 export const DEFAULT_KEYWORDS = [
