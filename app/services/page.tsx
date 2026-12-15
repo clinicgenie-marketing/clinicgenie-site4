@@ -69,7 +69,7 @@ export default function ServicesPage() {
               "object-cover max-lg:object-[82%_40%] lg:object-center",
           }}
           minHeight="max-lg:min-h-0 lg:min-h-[78vh]"
-          subtitleClassName="max-w-sm whitespace-pre-line text-pretty max-lg:mx-auto sm:max-w-[75%]"
+          subtitleClassName="max-w-sm whitespace-pre-line text-pretty max-lg:mx-auto sm:max-w-[min(75%,70ch)]"
           className={`${styles.hero} relative z-10 rounded-b-2xl shadow-lg max-lg:items-start max-lg:pb-20 lg:rounded-b-[44px]`}
         />
 

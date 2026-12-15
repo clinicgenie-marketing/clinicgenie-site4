@@ -61,7 +61,7 @@ export function AboutValuesTagline() {
   return (
     <motion.p
       className={cn(
-        "relative z-0 text-center font-display text-h6 font-regular italic leading-snug text-[#3A8093]",
+        "relative z-0 text-center font-display text-h6 font-normal italic leading-snug text-[#3A8093]",
         styles.tagline
       )}
       initial="hidden"

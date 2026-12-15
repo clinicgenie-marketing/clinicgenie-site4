@@ -131,7 +131,7 @@ export function LandingHeading({
 
 /** Shared max width for section body paragraphs */
 /** Desc P1 role: 75% of the inner content width at every breakpoint (see `.desc-p1` in globals.css). */
-export const landingParagraphWidth = "desc-p1 max-w-full sm:max-w-[75%]";
+export const landingParagraphWidth = "desc-p1 max-w-full sm:max-w-[min(75%,70ch)]";
 
 export function LandingBody({
   children,

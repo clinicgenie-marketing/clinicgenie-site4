@@ -100,7 +100,7 @@ export function DiagnosisFramework({
           </motion.ul>
 
           <motion.p
-            className={`relative z-0 text-center font-display text-h6 font-regular italic leading-snug text-[#9FDCE8] ${alliesStyles.tagline}`}
+            className={`relative z-0 text-center font-display text-h6 font-normal italic leading-snug text-[#9FDCE8] ${alliesStyles.tagline}`}
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-10% 0px" }}

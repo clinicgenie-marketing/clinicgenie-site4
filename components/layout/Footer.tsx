@@ -53,7 +53,7 @@ export function Footer() {
               <br />
               Research. Data. Results.
             </p>
-            <p className="font-display text-sm font-medium text-genie-300">
+            <p className="font-display text-sm font-normal text-genie-300">
               Magic you can measure.
             </p>
             <Link

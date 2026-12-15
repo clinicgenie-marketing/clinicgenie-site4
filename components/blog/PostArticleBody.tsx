@@ -18,7 +18,7 @@ function PostSectionView({
       <h2 className="font-display text-h3 text-ink-900">{section.heading}</h2>
 
       {section.body.map((para) => (
-        <p key={para.slice(0, 48)} className="text-body leading-relaxed text-ink-700">
+        <p key={para.slice(0, 48)} className="text-body leading-reading text-ink-700">
           {para}
         </p>
       ))}
@@ -28,7 +28,7 @@ function PostSectionView({
           {section.listLabel && (
             <p className="font-semibold text-ink-900">{section.listLabel}</p>
           )}
-          <ul className="flex list-disc flex-col gap-2 pl-6 text-body leading-relaxed text-ink-700 marker:text-ink-500">
+          <ul className="flex list-disc flex-col gap-2 pl-6 text-body leading-reading text-ink-700 marker:text-ink-500">
             {section.list.map((item) => (
               <li key={item.title}>
                 <span className="font-semibold text-ink-900">{item.title}</span>
@@ -73,9 +73,9 @@ export function PostArticleBody({ post }: { post: Post }) {
   if (!hasSections) {
     return (
       <div className="flex flex-col gap-4">
-        <p className="text-body leading-relaxed text-ink-700">{post.intro ?? post.dek}</p>
+        <p className="text-body leading-reading text-ink-700">{post.intro ?? post.dek}</p>
         {editorialNote(post.dek).map((para) => (
-          <p key={para.slice(0, 48)} className="text-body leading-relaxed text-ink-700">
+          <p key={para.slice(0, 48)} className="text-body leading-reading text-ink-700">
             {para}
           </p>
         ))}
@@ -86,7 +86,7 @@ export function PostArticleBody({ post }: { post: Post }) {
   return (
     <div className="flex flex-col gap-12">
       {post.intro && post.sections![0]?.heading !== "Introduction" && (
-        <p className="text-body leading-relaxed text-ink-700">{post.intro}</p>
+        <p className="text-body leading-reading text-ink-700">{post.intro}</p>
       )}
       {post.sections!.map((section, index) => (
         <PostSectionView

@@ -103,7 +103,7 @@ export function ServiceHero({
 
           <motion.div {...enter(t.serviceName)}>
             <h1
-              className="font-display text-h1 font-semibold uppercase tracking-tight text-balance lg:text-display"
+              className="font-display text-h1 font-semibold uppercase tracking-tight text-balance"
               style={{ color: highlightColor ?? accent }}
             >
               {title}

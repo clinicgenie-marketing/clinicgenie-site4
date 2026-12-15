@@ -10,7 +10,7 @@ import { CONTACT_SPECIALTIES } from "@/lib/data/contact";
 import styles from "./ContactSection.module.css";
 
 const FIELD_BASE =
-  "w-full rounded-xl border bg-white px-4 py-4 text-[0.9375rem] text-ink-900 placeholder:text-ink-500/55 transition-[box-shadow,border-color] duration-ui ease-out-soft focus:outline-none";
+  "w-full rounded-xl border bg-white px-4 py-4 text-base text-ink-900 placeholder:text-ink-500/55 transition-[box-shadow,border-color] duration-ui ease-out-soft focus:outline-none";
 const FIELD_REST = "border-hairline-light hover:border-genie-300/70";
 const FIELD_FOCUS =
   "border-genie-400 shadow-[0_0_0_3px_rgba(24,196,217,0.18),0_0_18px_rgba(24,196,217,0.12)]";

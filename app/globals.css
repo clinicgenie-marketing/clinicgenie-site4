@@ -35,7 +35,7 @@
   --btn-cta-py: 1rem;
   --btn-cta-px: 2rem;
   --btn-cta-gap: 0.5rem;
-  --btn-cta-size: 1rem;
+  --btn-cta-size: var(--text-button);
 
   --container:  75rem;
   --prose:      45rem;
@@ -49,20 +49,29 @@
   --dur-reveal: 700ms;
   --orb-size:   clamp(200px, 35vw, 480px);
 
-  /* Minor third type scale (ratio 1.200), base 16px */
-  --text-kicker: 0.694rem;    /* 11.11px */
-  --text-xs:     0.833rem;    /* 13.33px */
-  --text-sm:     0.833rem;    /* 13.33px */
-  --text-body:   1rem;        /* 16px */
-  --text-subtitle: 1.5rem;    /* 24px */
-  --text-h6:     1.2rem;      /* 19.2px */
-  --text-h5:     1.44rem;     /* 23.04px */
-  --text-h4:     1.728rem;    /* 27.65px */
-  --text-h3:     2.07375rem;  /* 33.18px */
-  --text-h2:     2.488125rem; /* 39.81px */
-  --text-h1:     2.98625rem;  /* 47.78px */
-  --text-lead:   var(--text-h6);
-  --text-display: 3.583rem;   /* 57.33px */
+  /* === TYPOGRAPHY SCALE — see docs/TYPOGRAPHY-SYSTEM.md ===
+     Major third (1.25) rounded to the 4px grid. Headings scale fluidly from
+     375px to 1280px viewports and stop growing beyond 1280px.
+     Fixed text sizes never scale: body copy is 16px at every width. */
+  --text-caption: 0.75rem;    /* 12px — captions, tags, meta */
+  --text-kicker:  0.75rem;    /* 12px — uppercase eyebrows */
+  --text-xs:      0.75rem;    /* 12px */
+  --text-sm:      0.875rem;   /* 14px — secondary text, labels */
+  --text-body:    1rem;       /* 16px — base body text (never smaller) */
+  --text-h6:      1.25rem;    /* 20px — subheading, card titles */
+  --text-lead:    clamp(1rem, 0.896rem + 0.442vw, 1.25rem);    /* 16 → 20px */
+  --text-subtitle:clamp(1.25rem, 1.146rem + 0.442vw, 1.5rem);  /* 20 → 24px */
+  --text-h5:      clamp(1.25rem, 1.146rem + 0.442vw, 1.5rem);  /* 20 → 24px */
+  --text-h4:      clamp(1.25rem, 1.043rem + 0.884vw, 1.75rem); /* 20 → 28px */
+  --text-h3:      clamp(1.5rem, 1.293rem + 0.884vw, 2rem);     /* 24 → 32px */
+  --text-h2:      clamp(1.75rem, 1.439rem + 1.326vw, 2.5rem);  /* 28 → 40px */
+  --text-h1:      clamp(2.25rem, 1.939rem + 1.326vw, 3rem);    /* 36 → 48px */
+  --text-display: clamp(2.5rem, 2.086rem + 1.768vw, 3.5rem);   /* 40 → 56px */
+
+  /* Buttons + navigation labels */
+  --text-button:    1rem;     /* 16px — default and medium CTAs */
+  --text-button-sm: 0.875rem; /* 14px — compact CTAs (nav, inline forms) */
+  --text-nav:       clamp(0.875rem, 0.375rem + 0.781vw, 1rem); /* 14px @1024 → 16px @1280 — desktop nav links (shown ≥1024px) */
 
   /* Landing finale + footer gradient stack */
   --finale-from: #2A6B77;
@@ -84,21 +93,10 @@
   :root { --page-pad: 2.5rem; }
 }
 
-@media (max-width: 1023px) {
-  :root {
-    --text-lead: var(--text-body);
-  }
-}
-
 @media (max-width: 639px) {
   :root {
-    --text-h1: 2.25rem;
-    --text-h2: 1.875rem;
-    --text-h3: 1.5rem;
-    --text-h4: 1.25rem;
     --btn-cta-py: 1rem;
     --btn-cta-px: 1.5rem;
-    --btn-cta-size: 0.9375rem;
   }
 }
 
@@ -172,7 +170,7 @@
     list-style: none;
     padding: 1.1rem 1.25rem;
     font-family: var(--font-outfit), Outfit, ui-sans-serif, system-ui, sans-serif;
-    font-size: 1rem;
+    font-size: var(--text-body);
     font-weight: 600;
     line-height: 1.4;
     color: #062d36;
@@ -326,7 +324,12 @@
   }
   .link-underline:hover { background-size: 100% 1.5px; }
 
-  .prose-reading { max-width: var(--prose); }
+  /* Long-form reading (legal, articles): ~65–75 characters per line at 16px. */
+  .prose-reading {
+    max-width: var(--prose);
+    font-size: var(--text-body);
+    line-height: 1.75;
+  }
 
   /* Primary CTA — Clinic Genie heading gradient + glass */
   .btn-cta {
@@ -371,14 +374,14 @@
     --btn-cta-py: 0.5rem;
     --btn-cta-px: 1rem;
     --btn-cta-gap: 0.5rem;
-    --btn-cta-size: 0.8125rem;
+    --btn-cta-size: var(--text-button-sm);
   }
 
   .btn-cta.btn-cta-md {
     --btn-cta-py: 1rem;
     --btn-cta-px: 1.5rem;
     --btn-cta-gap: 0.5rem;
-    --btn-cta-size: 0.9375rem;
+    --btn-cta-size: var(--text-button);
   }
 
   /* Ghost / secondary — same padding scale as gradient CTAs */
@@ -393,14 +396,14 @@
     --btn-cta-py: 0.5rem;
     --btn-cta-px: 1rem;
     --btn-cta-gap: 0.5rem;
-    --btn-cta-size: 0.8125rem;
+    --btn-cta-size: var(--text-button-sm);
   }
 
   .btn-shell.btn-shell-md {
     --btn-cta-py: 1rem;
     --btn-cta-px: 1.5rem;
     --btn-cta-gap: 0.5rem;
-    --btn-cta-size: 0.9375rem;
+    --btn-cta-size: var(--text-button);
   }
 
   /* Circular card arrow — brand gradient reveals on hover/focus */

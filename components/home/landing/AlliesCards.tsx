@@ -66,7 +66,7 @@ export function AlliesCards() {
             />
           </div>
           <div className="relative z-[2] flex flex-1 flex-col gap-2 px-6 py-6 sm:px-8 sm:py-6">
-            <h3 className="font-display text-[20px] font-semibold text-onDark lg:text-base">
+            <h3 className="font-display text-h6 font-semibold text-onDark lg:text-base">
               {ally.name}
             </h3>
             <p className="text-body leading-relaxed text-onDark-muted">{ally.body}</p>
@@ -96,7 +96,7 @@ export function AlliesTagline() {
   return (
     <motion.p
       className={cn(
-        "relative z-0 text-center font-display text-h6 font-regular italic leading-snug text-[#9FDCE8]",
+        "relative z-0 text-center font-display text-h6 font-normal italic leading-snug text-[#9FDCE8]",
         styles.tagline
       )}
       initial="hidden"

@@ -98,7 +98,7 @@ export default function ContactPage() {
                     {i + 1}
                   </span>
                   <div className="flex flex-col gap-2">
-                    <h3 className="font-display text-[1.125rem] font-semibold leading-snug text-ink-900">
+                    <h3 className="font-display text-h6 font-semibold leading-snug text-ink-900">
                       {step.title}
                     </h3>
                     <p className="text-pretty text-body leading-relaxed text-ink-700">

@@ -226,7 +226,7 @@ export function ProcessSteps({ steps, tone = "dark" }: { steps: Step[]; tone?: "
                   )}
                 </span>
                 {/* step number badge */}
-                <span className="absolute -bottom-1 -right-1 z-20 grid h-5 w-5 place-items-center rounded-full bg-genie-600 text-[10px] font-bold text-white shadow">
+                <span className="absolute -bottom-1 -right-1 z-20 grid h-5 w-5 place-items-center rounded-full bg-genie-600 text-caption font-bold text-white shadow">
                   {s.n}
                 </span>
               </div>

@@ -61,7 +61,7 @@ export function PageFinaleCTA({
         </Reveal>
         {footnote && (
           <Reveal delay={0.3} className="flex w-full justify-center">
-            <p className="mx-auto max-w-full text-center text-sm text-[#8FB7C2] sm:max-w-[75%]">
+            <p className="mx-auto max-w-full text-center text-sm text-[#8FB7C2] sm:max-w-[min(75%,70ch)]">
               {footnote}
             </p>
           </Reveal>

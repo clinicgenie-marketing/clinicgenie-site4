@@ -72,7 +72,7 @@ export function FaqAccordion({
               aria-controls={panelId}
               className="group flex w-full items-start gap-4 px-6 py-6 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-genie-100 focus-visible:ring-inset sm:px-6 sm:py-6"
             >
-              <span className="min-w-0 flex-1 font-display text-[1.25rem] font-semibold leading-snug text-ink-900">
+              <span className="min-w-0 flex-1 font-display text-h6 font-semibold leading-snug text-ink-900">
                 {item.q}
               </span>
               <FaqToggleIcon open={isOpen} />

@@ -94,7 +94,7 @@
 
   .title {
     margin-top: 1rem;
-    font-size: 2.488125rem;
+    font-size: var(--text-h2);
     line-height: 1.1;
   }
 

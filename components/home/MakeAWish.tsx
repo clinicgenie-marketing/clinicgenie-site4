@@ -158,8 +158,8 @@ export function MakeAWish({
               key="placeholder"
               aria-hidden="true"
               className={cn(
-                "pointer-events-none absolute inset-y-0 left-0 flex items-center py-2 text-[0.8125rem]",
-                isStacked ? "whitespace-nowrap pr-1" : "truncate py-2 text-[0.9375rem]",
+                "pointer-events-none absolute inset-y-0 left-0 flex items-center py-2 text-sm",
+                isStacked ? "whitespace-nowrap pr-1" : "truncate py-2 text-base",
                 isLight ? "text-[#A8B4B8]" : "text-onDark-faint"
               )}
               initial={
@@ -183,7 +183,7 @@ export function MakeAWish({
           aria-label={PLACEHOLDER}
           className={cn(
             "w-full min-w-0 bg-transparent focus:outline-none",
-            isStacked ? "py-2 text-[0.8125rem]" : "py-2 text-[0.9375rem]",
+            isStacked ? "py-2 text-sm" : "py-2 text-base",
             isLight ? "text-ink-900" : "text-onDark"
           )}
         />

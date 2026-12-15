@@ -72,7 +72,7 @@ export function ExpertsCards() {
                 "hover:shadow-glow-sm sm:min-h-72 sm:grid-rows-[4.5rem_3.25rem_1fr] sm:gap-4 sm:px-6 sm:py-6"
               )}
             >
-              <h3 className="line-clamp-3 w-full font-display text-[20px] font-semibold leading-snug tracking-tight text-onDark lg:text-lg">
+              <h3 className="line-clamp-3 w-full font-display text-h6 font-semibold leading-snug tracking-tight text-onDark">
                 {role.title}
               </h3>
 
@@ -101,7 +101,7 @@ export function ExpertsTagline() {
   return (
     <motion.p
       className={cn(
-        "relative z-0 text-center font-display text-h6 font-regular italic leading-snug text-genie-300",
+        "relative z-0 text-center font-display text-h6 font-normal italic leading-snug text-genie-300",
         styles.tagline
       )}
       initial="hidden"

@@ -22,7 +22,7 @@ export function AboutOverlapHero() {
         minHeight="min-h-0"
         copyClassName="max-w-5xl"
         titleClassName="max-w-none md:whitespace-nowrap"
-        subtitleClassName="max-w-xs sm:max-w-[75%] whitespace-pre-line text-pretty"
+        subtitleClassName="max-w-xs sm:max-w-[min(75%,70ch)] whitespace-pre-line text-pretty"
         className="max-lg:items-start max-lg:pb-[calc((100vw-2*var(--page-pad))*3/4)] lg:pb-56"
       />
 

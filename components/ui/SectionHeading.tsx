@@ -107,7 +107,7 @@ export function SectionHeading({
         <Reveal variant="up" delay={0.1} className="mt-4">
           <p
             className={cn(
-              "font-display text-body font-normal text-pretty max-w-sm sm:max-w-[75%] lg:text-h6 xl:text-subtitle",
+              "font-display text-body font-normal text-pretty max-w-sm sm:max-w-[min(75%,70ch)] lg:text-h6 xl:text-subtitle",
               tone === "dark" ? "text-onDark-muted" : "text-ink-700",
               centerAll && "mx-auto",
               centerDesktopLeftMobile && "max-lg:mx-0 lg:mx-auto",
@@ -129,7 +129,7 @@ export function SectionHeading({
               centerDesktopLeftMobile && "max-lg:mx-0 lg:mx-auto",
               leftDesktopCenterMobile && "max-lg:mx-auto lg:mx-0",
               subtitleClassName ??
-                "max-w-full sm:max-w-[75%] whitespace-pre-line text-pretty"
+                "max-w-full sm:max-w-[min(75%,70ch)] whitespace-pre-line text-pretty"
             )}
           >
             {bodyText}

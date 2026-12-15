@@ -64,7 +64,7 @@ export function PillarMechanicsSection({ pillar }: { pillar: CorePillar }) {
                 className={hairlineGridItemClass(index, items.length)}
               >
                 <article className="flex flex-col items-start">
-                  <h3 className="font-display text-[1.125rem] font-semibold leading-snug text-white">
+                  <h3 className="font-display text-h6 font-semibold leading-snug text-white">
                     {item.title}
                   </h3>
                   <p className="mt-2 text-body leading-relaxed text-onDark-muted">{item.body}</p>

@@ -143,7 +143,7 @@ export function Nav() {
                       aria-disabled="true"
                       title="Coming soon"
                       className={cn(
-                        "relative inline-flex cursor-default items-center rounded-pill px-4 py-2 text-[0.9375rem] font-semibold tracking-[0.01em]",
+                        "relative inline-flex cursor-default items-center rounded-pill px-4 py-2 text-nav",
                         light ? "text-ink-400" : "text-onDark-muted/60"
                       )}
                     >
@@ -159,7 +159,7 @@ export function Nav() {
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "relative inline-flex items-center rounded-pill px-4 py-2 text-[0.9375rem] font-semibold tracking-[0.01em] transition-colors duration-ui",
+                      "relative inline-flex items-center rounded-pill px-4 py-2 text-nav transition-colors duration-ui",
                       light
                         ? active
                           ? "bg-ink-900 text-white"
@@ -182,6 +182,7 @@ export function Nav() {
                 href={PRIMARY_CTA.href}
                 size="sm"
                 withMiniOrb
+                className="whitespace-nowrap"
                 ariaCurrent={pathname === PRIMARY_CTA.href ? "page" : undefined}
               >
                 {PRIMARY_CTA.label}

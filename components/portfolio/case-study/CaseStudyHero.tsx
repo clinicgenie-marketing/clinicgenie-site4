@@ -108,7 +108,7 @@ export function CaseStudyHero({
                 {study.name}
               </p>
             </div>
-            <h1 className="max-w-prose font-display text-h1 font-semibold leading-[1.15] tracking-tight text-ink-900 lg:text-display lg:leading-[1.12]">
+            <h1 className="max-w-prose font-display text-h1 font-semibold leading-[1.15] tracking-tight text-ink-900">
               {renderHeroLine(study.line, study.heroHighlight)}
             </h1>
           </div>

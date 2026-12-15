@@ -39,7 +39,7 @@ export function CaseStudyMetrics({ study }: { study: CaseStudy }) {
                 className={hairlineGridItemClass(index, study.changes.length)}
               >
                 <article className="flex flex-col items-start">
-                  <h3 className="font-display text-[1.125rem] font-semibold leading-snug text-white">
+                  <h3 className="font-display text-h6 font-semibold leading-snug text-white">
                     {change.title}
                   </h3>
                   {change.body ? (
